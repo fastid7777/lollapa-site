@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>技術・製品 | LOLLAPA — 合わせガラスLEDとフィルム型透明LED</title>
+<meta name="description" content="透明合わせガラスLEDとフィルム型透明LEDの構造の違い、ピクセルピッチ（P4〜P40）と視距離の計算、曲面への対応、映像制御システム、AD-GLASSの仕様、KC認証・試験成績、光害基準まで、設計に必要な技術基準を整理しました。">
+<link rel="canonical" href="https://lollapa.co.kr/ja/technology.html">
+<link rel="alternate" hreflang="ko" href="https://lollapa.co.kr/technology.html">
+<link rel="alternate" hreflang="en" href="https://lollapa.co.kr/en/technology.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://lollapa.co.kr/zh/technology.html">
+<link rel="alternate" hreflang="ja" href="https://lollapa.co.kr/ja/technology.html">
+<link rel="alternate" hreflang="x-default" href="https://lollapa.co.kr/technology.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="LOLLAPA">
+<meta property="og:title" content="技術・製品 | LOLLAPA — 合わせガラスLEDとフィルム型透明LED">
+<meta property="og:description" content="二つの方式の構造の違い、ピッチと視距離、曲面対応、制御システム、AD-GLASSの仕様、認証・試験成績をまとめています。">
+<meta property="og:url" content="https://lollapa.co.kr/ja/technology.html">
+<meta property="og:image" content="https://lollapa.co.kr/assets/img/content-curved-film-mockup.jpg">
+<meta property="og:locale" content="ja_JP">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="shell">
+    <a class="brand" href="index.html" aria-label="LOLLAPA — ホーム"><img src="../assets/img/logo-lollapa.svg" alt="LOLLAPA" width="119" height="34"></a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="メニューを開く">
+      <span aria-hidden="true"></span>
+    </button>
+
+    <nav class="nav" id="primary-nav" aria-label="メインメニュー">
+      <a href="technology.html" aria-current="page">技術・製品</a>
+      <a href="cases.html">施工事例</a>
+      <a href="contact.html">会社紹介・お問い合わせ</a>
+      <a class="header-phone header-mail" href="mailto:fastid1004@naver.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18c.6 0 1 .4 1 1v11c0 .6-.4 1-1 1H3c-.6 0-1-.4-1-1v-11c0-.6.4-1 1-1zm9 7.2 7.7-5.2H4.3L12 12.7zm0 2.2L4 10.2v6.3h16v-6.3l-8 4.7z"/></svg>
+        fastid1004@naver.com
+      </a>
+      <div class="lang-switch" role="group" aria-label="言語選択">
+        <a href="../index.html" hreflang="ko" lang="ko">KR</a>
+        <a href="../en/index.html" hreflang="en" lang="en">EN</a>
+        <a href="../zh/index.html" hreflang="zh-Hans" lang="zh-CN">中文</a>
+        <a href="index.html" hreflang="ja" lang="ja" aria-current="true">日本語</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="shell">
+      <nav class="crumbs" aria-label="現在位置">
+        <a href="index.html">ホーム</a><span>/</span><span>技術・製品</span>
+      </nav>
+      <h1>ガラスに映像を入れる二つの方法、<br>そしてその差を決める数字</h1>
+      <p>透明LEDは製品名よりも、構造と条件が重要です。どの方式でガラスにLEDを入れるか、どれだけ密に並べるか、どこから見るかで結果が変わります。ロラパはこの構造と素材、配線・駆動の設計を直接扱い、発注者と設計担当が見積書を検討するときに確認すべき基準をこのページにまとめました。</p>
+    </div>
+  </section>
+
+  <!-- ============================================== 1. 合わせガラスLED -->
+  <section class="section">
+    <div class="shell">
+      <div class="split split--media-wide">
+        <div class="reveal">
+          <span class="eyebrow">Technology 01</span>
+          <h2 style="font-size:clamp(24px,3vw,34px);">合わせガラスLED — ガラス自体がスクリーンになる構造</h2>
+          <div class="prose" style="margin-top:22px;">
+            <p>合わせガラスLEDは、2枚以上のガラスの間にLED素子と透明回路を配置し、レジン（RESIN）またはPVB・SGPなどの建築用合わせフィルムで一体化した<strong>建築材料としての安全ガラス型ディスプレイ</strong>です。</p>
+            <p>LEDが外部に直接露出しないため、雨水や埃、衝撃から素子を守るのに適しており、別途の電光板ハウジングを足す必要もありません。映像が消えればガラスの向こうの背景がそのまま見え、点灯すればガラス面全体がスクリーンになります。</p>
+            <p>建築用合わせガラスは、数十年にわたり建築物と自動車産業で使われてきた工程です。そのためカーテンウォール、手すり、キャノピー、スカイブリッジのように<strong>建築構造物の一部として使われる場所</strong>に適しています。</p>
+          </div>
+        </div>
+        <figure class="reveal">
+          <img src="../assets/img/content-led-array.jpg" alt="製作工程で配列を確認する合わせガラスLEDパネル" loading="lazy">
+          <figcaption>製作段階で配列と回路を確認するLEDパネル。合わせ前の工程でピクセル間隔と配線が確定します。</figcaption>
+        </figure>
+      </div>
+
+      <figure class="reveal" style="margin:46px auto 0; max-width:900px;">
+        <img src="../assets/img/content-curtainwall-install.jpg" alt="ガラスカーテンウォール工事現場で吸着機により大型ガラスパネルを設置する作業員" loading="lazy" width="900" height="600" style="width:100%; height:auto; border-radius:var(--radius);">
+        <figcaption style="margin-top:12px; color:var(--muted); font-size:12.5px; line-height:1.6;">非整形のガラスファサードに合わせガラスLEDパネルを吸着機で載せて固定する施工現場。パネルごとに大きさと角度が異なるため、製作図をもとに現場で位置を決めます。</figcaption>
+      </figure>
+      <figure class="shot shot--169 reveal" style="margin:44px auto 0; max-width:900px;">
+        <div class="shot__frame">
+          <img src="../assets/img/panel-test-array.jpg" alt="透明合わせガラスLEDパネル4枚をつなげて点灯した検査" loading="lazy" width="1200" height="675">
+        </div>
+        <figcaption>合わせガラスLEDパネル4枚をつなげて点灯した検査。ガラス内側のLED配列と表示状態を、実際の駆動で確認します。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================================================ 2. 方式の比較 -->
+  <section class="section section--paper">
+    <div class="shell">
+      <div class="section-head reveal">
+        <span class="eyebrow">Comparison</span>
+        <h2>合わせガラス型とフィルム型、何が違うのか</h2>
+        <p>どちらの製品も透明なガラスに映像を表現しますが、ディスプレイがガラスと<strong>一体か</strong>、ガラスに<strong>貼られているか</strong>が違います。この差が耐久性と、適用できる現場を分けます。</p>
+      </div>
+
+      <div class="table-wrap reveal" style="margin-top:36px;">
+        <table>
+          <caption>合わせガラスLEDとフィルム型透明LEDの比較（一般的な適用基準）</caption>
+          <thead>
+            <tr>
+              <th scope="col">区分</th>
+              <th scope="col">合わせガラスLED</th>
+              <th scope="col">フィルム型透明LED</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">基本概念</th><td>ガラス自体がディスプレイ</td><td>既存ガラスにディスプレイを貼る</td></tr>
+            <tr><th scope="row">LEDの位置</th><td>2枚のガラスの間に封入</td><td>フィルム表面に形成し、保護層で被覆</td></tr>
+            <tr><th scope="row">耐久性</th><td>ガラスが割れない限り外部環境と遮断</td><td>保護層があっても外部環境の影響を受ける</td></tr>
+            <tr><th scope="row">施工方式</th><td>ガラスの製作・搬入・固定までの工程が必要</td><td>既存ガラス面に貼付、ガラス交換は不要</td></tr>
+            <tr><th scope="row">曲面</th><td>平面が中心（成形・フレームの検討が必要）</td><td>曲面ガラスにも密着施工が可能</td></tr>
+            <tr><th scope="row">適した現場</th><td>メディアファサード、公共・文化施設、橋梁、長期運用施設</td><td>屋内のショーウィンドウ、ロビー、展示・短期プロジェクト、曲面部</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="split" style="margin-top:56px;">
+        <figure class="reveal">
+          <img src="../assets/img/case-mokpo-film-interior.jpg" alt="屋内から見たフィルム型透明LEDの貼付面 — フィルム越しに外の景観がそのまま見える" loading="lazy">
+          <figcaption>フィルム型はガラスに貼る方式なので、既存の窓をそのまま使えます。写真は木浦メディアボックス内部から見たP12フィルムの貼付面です。</figcaption>
+        </figure>
+        <div class="reveal">
+          <h3 style="font-size:22px;">現場によって答えが変わります</h3>
+          <p style="margin-top:14px; color:var(--muted); font-size:15.5px; line-height:1.85;">
+            長期間運用するメディアファサードと公共施設には合わせガラス型を、屋内中心の短期プロジェクトや曲面・既存ガラスをそのまま使う現場にはフィルム型を提案します。
+            一つの現場で両方式を併用する構成も可能です。
+          </p>
+          <ul class="checklist" style="margin-top:22px;">
+            <li><strong>フィルム型の例</strong> — 丹陽シルソム生態探訪橋P8（屋内貼付型）、木浦総合競技場メディアボックスP12</li>
+            <li><strong>合わせガラス型の例</strong> — 釜山映画の殿堂メディアキューブ、釜岩複合メルチセンター外壁</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================== 3. ピッチと視距離 -->
+  <section class="section">
+    <div class="shell">
+      <div class="section-head reveal">
+        <span class="eyebrow">Pixel pitch</span>
+        <h2>P値は性能等級ではなく、視距離に合わせた選択肢です</h2>
+        <p>ピッチ（Pitch）は、LED素子と素子の中心間隔をmmで示した値です。P6は6mm、P20は20mm間隔です。同じ大きさならピッチが小さいほどピクセルが増えて解像度が上がり、透過率は下がります。</p>
+      </div>
+
+      <div class="table-wrap reveal" style="margin-top:36px;">
+        <table>
+          <caption>視距離と空間によるピッチ検討範囲 — 最小視距離 = ピッチ(mm) × 1m、最適鑑賞距離 = ピッチ(mm) × 1.5〜2m</caption>
+          <thead>
+            <tr>
+              <th scope="col">ピッチ規格</th>
+              <th scope="col">検討する空間</th>
+              <th scope="col">コンテンツ検討の方向</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">P2〜P4</th><td>屋内サイネージ、ショーウィンドウ<span class="sub">視距離2〜5m</span></td><td>細かい画像と文字、製品のディテール</td></tr>
+            <tr><th scope="row">P6・P8</th><td>ロビー、歩行型メディアウォール、屋内展示<span class="sub">視距離6〜12m</span></td><td>案内映像、フォトゾーンコンテンツ</td></tr>
+            <tr><th scope="row">P10・P12</th><td>中層部カーテンウォール、歩道橋メディア手すり<span class="sub">視距離10〜20m</span></td><td>透過性と解像度のバランス</td></tr>
+            <tr><th scope="row">P15・P16</th><td>道路の向かいから見るカーテンウォール<span class="sub">視距離15〜30m</span></td><td>太い文字と大きな形のグラフィック</td></tr>
+            <tr><th scope="row">P20・P25</th><td>広場、大型建築ファサード<span class="sub">視距離30〜40m</span></td><td>大型メディアアート、象徴的なイメージ</td></tr>
+            <tr><th scope="row">P30・P40</th><td>遠方から見る超大型外壁<span class="sub">視距離30m以上</span></td><td>光のパターンと大きな動き中心</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid grid--2" style="margin-top:40px;">
+        <div class="reveal">
+          <h3 style="font-size:20px;">同じ面積でもピクセル数は大きく変わります</h3>
+          <p style="margin-top:12px; color:var(--muted); font-size:15px; line-height:1.8;">横6m・縦3m（18㎡）の画面に同じピッチを適用した場合の理論値です。パネルの継ぎ目と実際の配置は除いた数値です。</p>
+          <div class="table-wrap" style="margin-top:20px;">
+            <table>
+              <thead>
+                <tr><th scope="col">ピッチ</th><th scope="col">画面解像度</th><th scope="col">総ピクセル数</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">P6</th><td>1,000 × 500</td><td>約500,000</td></tr>
+                <tr><th scope="row">P10</th><td>600 × 300</td><td>約180,000</td></tr>
+                <tr><th scope="row">P20</th><td>300 × 150</td><td>約45,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="reveal">
+          <h3 style="font-size:20px;">透過率との反比例</h3>
+          <p style="margin-top:12px; color:var(--muted); font-size:15px; line-height:1.8;">密なピッチ（P3.9・P6）は高解像度の表現に有利ですが、単位面積あたりのLEDと配線が増えて透過率は60〜70%程度まで下がります。余裕のあるピッチ（P10・P15・P20）は80〜90%以上を確保し、自然光と視界を保ちます。代わりに近くで見るとドットが見えます。</p>
+          <div class="note">
+            透過率はLEDパッケージの大きさ、配線・基板の構造、ガラス構成にも影響されます。「P15は何パーセント」と断定するより、そのモデルの測定条件と完成パネルの試験資料を確認するほうが正確です。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================== 4. 曲面への対応 -->
+  <section class="section section--paper">
+    <div class="shell">
+      <div class="split">
+        <div class="reveal">
+          <span class="eyebrow">Curved glass</span>
+          <h2 style="font-size:clamp(24px,3vw,34px);">曲面ガラスにも画面を貼れます</h2>
+          <div class="prose" style="margin-top:22px;">
+            <p>キャビネット型LEDは厚みと重さのため曲面に密着させにくく、平面ガラスパネルも別途の曲面成形とフレームが必要です。そのため曲面部は照明で処理し、画面は平面に入れる妥協が繰り返されてきました。</p>
+            <p>フィルム型透明LEDは、曲面ガラスの内側面に直接貼付します。上下に厚いフレームを足す必要がなく、ガラスのラインがそのまま残ります。ロビーの曲面パーティション、アトリウムを包むカーテンウォール、湾曲したショーウィンドウに適用できます。</p>
+            <p>曲面は、曲率半径とパネル分割、配線の取り出し位置を先に確認する必要があります。モックアップ・サンプルの検討を経て曲率と視認性を確認したうえで、本施工の仕様を確定します。</p>
+          </div>
+        </div>
+        <figure class="reveal">
+          <img src="../assets/img/content-curved-film-mockup.jpg" alt="曲面ガラスの内側面にフィルム型透明LEDを貼付したモックアップ" loading="lazy">
+          <figcaption>曲面ガラスの一面全体を画面にしたP6フィルム型モックアップ。フレームなしでガラスのラインがそのまま続きます。</figcaption>
+        </figure>
+      </div>
+
+      <div class="grid grid--3 reveal" style="margin-top:48px;">
+        <div class="card" style="border:none; background:transparent;">
+          <div class="card__media" style="border-radius:var(--radius); overflow:hidden;">
+            <img src="../assets/img/content-curved-film-macro.jpg" alt="カーブしたガラスに貼付したフィルム型LEDの近接撮影" loading="lazy">
+          </div>
+          <div class="card__body" style="padding:18px 2px 0;">
+            <h3 style="font-size:17px;">曲率に合わせた密着</h3>
+            <p>フィルムを曲面に直接貼付し、角が浮いたり継ぎ目が開いたりする問題を減らします。</p>
+          </div>
+        </div>
+        <div class="card" style="border:none; background:transparent;">
+          <div class="card__media" style="border-radius:var(--radius); overflow:hidden;">
+            <img src="../assets/img/content-led-panel-product.jpg" alt="透明LEDパネルの発光状態の比較" loading="lazy">
+          </div>
+          <div class="card__body" style="padding:18px 2px 0;">
+            <h3 style="font-size:17px;">点灯・消灯の比較</h3>
+            <p>点灯すれば画面、消灯すればガラス。昼の透明さと夜の鮮明さを併せて確認します。</p>
+          </div>
+        </div>
+        <div class="card" style="border:none; background:transparent;">
+          <div class="card__media" style="border-radius:var(--radius); overflow:hidden;">
+            <img src="../assets/img/content-transparent-display-room.jpg" alt="屋内空間に設置された透明ディスプレイ" loading="lazy">
+          </div>
+          <div class="card__body" style="padding:18px 2px 0;">
+            <h3 style="font-size:17px;">屋内への適用</h3>
+            <p>ロビー・ショールーム・展示場のように近距離で見る空間は、P4〜P10の範囲を検討します。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================ 5. 明るさと制御 -->
+  <section class="section">
+    <div class="shell">
+      <div class="section-head reveal">
+        <span class="eyebrow">Brightness &amp; control</span>
+        <h2>明るさと制御システム</h2>
+        <p>製品の最大輝度と、現場で許容される運用輝度は違います。どこに設置するかで必要な輝度の基準が変わり、その輝度を保つ装置が映像制御システムです。</p>
+      </div>
+
+      <div class="split" style="margin-top:40px; align-items:start;">
+        <div class="reveal">
+          <div class="table-wrap">
+            <table>
+              <caption>設置環境による輝度検討の基準</caption>
+              <thead>
+                <tr><th scope="col">設置環境</th><th scope="col">検討輝度</th><th scope="col">備考</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">屋内</th><td>1,000 〜 2,500 nits</td><td>ロビー・ショールーム・展示場</td></tr>
+                <tr><th scope="row">屋外（直射日光）</th><td>5,000 〜 7,500 nits 以上</td><td>昼間の視認性を確保</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="margin-top:16px; color:var(--muted); font-size:13.5px;">実際の現場の輝度と消費電力は、コンテンツ、輝度設定、設置方向、周辺照度によって変わります。</p>
+        </div>
+
+        <div class="reveal">
+          <h3 style="font-size:20px;">MCU — 画面の頭脳</h3>
+          <p style="margin-top:12px; color:var(--muted); font-size:15px; line-height:1.8;">
+            映像信号を受け、LEDモジュールとメディアガラスに合わせて分配し、解像度・色・輝度・同期・信号の安定性を制御する機器です。
+            良いパネルを使っていても制御の構成が貧弱だと、画面の乱れ、色ムラ、部分的なブラックアウトが起きます。
+          </p>
+          <ul class="checklist" style="margin-top:20px;">
+            <li><strong>Novastar</strong> — 公共・大型現場での検証事例が多く、多重出力とバックアップ構成、ピクセル単位の色・輝度補正に強みがあります。</li>
+            <li><strong>Colorlight</strong> — 価格競争力と高解像度への対応を備えた実力型の構成。予算が重要な現場に適します。</li>
+            <li><strong>運用機能</strong> — リアルタイム送出、予約コンテンツ、遠隔からのコンテンツ変更、複数画面の統合管理、輝度・再生時間の制御、状態確認</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================= 6. 標準モデル仕様 -->
+  <section class="section section--paper">
+    <div class="shell">
+      <div class="section-head reveal">
+        <span class="eyebrow">Specification</span>
+        <h2>合わせガラスLED 標準モデルの例</h2>
+        <p>標準モデルを上下・左右につないで、メディアウォール全体の面積を拡張します。下記の数値は標準モデル基準で、現場条件に合わせて大きさ・厚み・色を製作します。</p>
+      </div>
+
+      <div class="table-wrap reveal" style="margin-top:36px;">
+        <table>
+          <caption>P6 合わせガラスLED 標準モデル — 実際の仕様はガラスサイズ、LED配列、現場の設計条件によって変わります</caption>
+          <tbody>
+            <tr><th scope="row">ピクセルピッチ</th><td>P6（6mm）</td></tr>
+            <tr><th scope="row">標準モデルサイズ</th><td>2,000 × 1,200mm</td></tr>
+            <tr><th scope="row">ガラス構成</th><td>6Tガラス + 2.5T LED Layer + 6Tガラス</td></tr>
+            <tr><th scope="row">全体の厚み</th><td>約14.5mm</td></tr>
+            <tr><th scope="row">LED数</th><td>P6配列基準 約66,600個</td></tr>
+            <tr><th scope="row">実験室測定輝度</th><td>最大7,200 nits</td></tr>
+            <tr><th scope="row">最大単一ガラス製作</th><td>約4,000 × 1,500mm</td></tr>
+            <tr><th scope="row">重量（例）</th><td>6T + 2.28 PVB + 6T 構成で約51kg/㎡ — 構造体の許容荷重の検討が必要</td></tr>
+            <tr><th scope="row">透過率</th><td>モデルにより約60%〜最大95%</td></tr>
+            <tr><th scope="row">保護等級</th><td>仕様基準IP67（電源引込部・コネクタ・制御盤・フレーム接合部を含む全体の防水設計が必要）</td></tr>
+            <tr><th scope="row">制御システム</th><td>Novastarベースの送信・受信カードおよび映像プロセッサ連携</td></tr>
+            <tr><th scope="row">ガラス色</th><td>透明・グレー・ブロンズ・ブルー・グリーンおよび注文色の検討</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="reveal" style="margin-top:20px; color:var(--muted); font-size:13.5px;">
+        合わせガラスLEDは、ガラス技術とLED技術、回路・電源・制御技術、合わせ工程、建築施工技術が同時にかみ合って初めて成り立つ製品です。高解像度モデルほど製作の難度が上がるため、サンプルの検討と試験資料の確認を先にお勧めします。
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================== 8. AD-GLASS 仕様 -->
+  <section class="section" id="ad-glass">
+    <div class="shell">
+      <div class="section-head reveal">
+        <span class="eyebrow">AD-GLASS · Media facade</span>
+        <h2>合わせガラス型メディアファサード AD-GLASS — 屋内 P4・P6・P8、屋外 P15・P20・P30</h2>
+        <p>1,000 × 1,000mm のガラス1枚が基本モジュールです。ピッチが密なほど解像度は上がり透過率は下がるため、視距離に合わせて屋内は P4〜P8、屋外は P15〜P30 に分けて提案します。</p>
+      </div>
+
+      <div class="table-wrap reveal" style="margin-top:44px;">
+        <table>
+          <caption>屋内用メディアファサード — AD-GLASS P4・P6・P8（ガラス 1,000×1,000mm 標準モジュール、LED 2×2mm）</caption>
+          <thead>
+            <tr><th scope="col">モデル</th><th scope="col">LEDピッチ</th><th scope="col">LED配列</th><th scope="col">LED数量</th><th scope="col">透過率</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">AD-GLASS P4</th><td>4mm</td><td>250列 × 250行</td><td>62,500個</td><td>約75.0%</td></tr>
+            <tr><th scope="row">AD-GLASS P6</th><td>6mm</td><td>166列 × 166行</td><td>27,556個</td><td>約88.9%</td></tr>
+            <tr><th scope="row">AD-GLASS P8</th><td>8mm</td><td>125列 × 125行</td><td>15,625個</td><td>約93.8%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap reveal" style="margin-top:28px;">
+        <table>
+          <caption>屋外用メディアファサード — AD-GLASS P15・P20・P30（ガラス 1,000×1,000mm 標準モジュール、LED 2×2mm）</caption>
+          <thead>
+            <tr><th scope="col">モデル</th><th scope="col">LEDピッチ</th><th scope="col">LED配列</th><th scope="col">LED数量</th><th scope="col">透過率</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">AD-GLASS P15</th><td>15mm</td><td>66列 × 66行</td><td>4,356個</td><td>約98.2%</td></tr>
+            <tr><th scope="row">AD-GLASS P20</th><td>20mm</td><td>50列 × 50行</td><td>2,500個</td><td>約99.0%</td></tr>
+            <tr><th scope="row">AD-GLASS P30</th><td>30mm</td><td>33列 × 33行</td><td>1,089個</td><td>約99.6%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap reveal" style="margin-top:28px;">
+        <table>
+          <caption>設置空間と視距離による推奨ピッチ — コンテンツと周辺の明るさに応じて調整します</caption>
+          <thead>
+            <tr><th scope="col">設置空間</th><th scope="col">主な視距離</th><th scope="col">推奨ピッチ</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">屋内ロビー</th><td>3〜6m</td><td>P4〜P6</td></tr>
+            <tr><th scope="row">歩行者空間</th><td>6〜12m</td><td>P6〜P10</td></tr>
+            <tr><th scope="row">広場・公園</th><td>10〜25m</td><td>P10〜P20</td></tr>
+            <tr><th scope="row">建築外壁</th><td>20〜50m</td><td>P20〜P30</td></tr>
+            <tr><th scope="row">超大型景観ファサード</th><td>40m以上</td><td>P30〜P40</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="spec-note reveal">
+        <p><strong>視野角 α = 2 × tan⁻¹（H / 2D）</strong> — Hは画面の高さ、Dは視距離です。画面が高いほど同じ距離でも視野角が大きくなるため、上記の推奨ピッチは画面全体を一度に見る条件を基準にしています。</p>
+        <p>P20（20mm）基準の推奨最小視距離は約20mです。ガラスの大きさ・厚み・色とモジュール分割は現場条件に合わせて製作し、試験成績と認証は下の<a href="#certification">認証・試験成績</a>でご確認いただけます。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================== 9. 認証・試験成績 -->
+  <section class="section section--paper" id="certification">
+    <div class="shell">
+      <div class="section-head reveal">
+        <span class="eyebrow">Certification &amp; test reports</span>
+        <h2>KC認証と試験成績、事業証明書類</h2>
+        <p>供給する透明LEDモジュールはKC認証（P8・P12・P20）を取得し、防水（IPX7）と熱衝撃・耐風圧・振動・促進耐候・難燃・高温高湿・耐塩水・砂塵耐久の試験成績を備えています。新製品（NEP）認証と、革新製品・優秀製品の指定資料も併せて整理しました。</p>
+      </div>
+
+      <div class="cert-group reveal">
+        <h3 class="cert-group__title">KC認証・製品指定</h3>
+        <div class="cert-grid">
+          <figure class="cert"><img src="../assets/img/cert-kc-p8.jpg" alt="KC認証書 — Pitch 8mm 透明LEDモジュール" loading="lazy" width="321" height="461"><figcaption>KC認証・P8</figcaption></figure>
+          <figure class="cert"><img src="../assets/img/cert-kc-p12.jpg" alt="KC認証書 — Pitch 12mm 透明LEDモジュール" loading="lazy" width="321" height="461"><figcaption>KC認証・P12</figcaption></figure>
+          <figure class="cert"><img src="../assets/img/cert-kc-p20.jpg" alt="KC認証書 — Pitch 20mm 透明LEDモジュール" loading="lazy" width="321" height="461"><figcaption>KC認証・P20</figcaption></figure>
+          <figure class="cert"><img src="../assets/img/cert-nep.jpg" alt="新製品（NEP）認証書 — フィルム型透明LEDディスプレイ" loading="lazy" width="322" height="461"><figcaption>新製品認証（NEP）</figcaption></figure>
+          <figure class="cert"><img src="../assets/img/cert-innovative.jpg" alt="革新製品指定書 — 透明LEDディスプレイ" loading="lazy" width="321" height="461"><figcaption>革新製品指定</figcaption></figure>
+          <figure class="cert"><img src="../assets/img/cert-excellent.jpg" alt="優秀製品指定証書 — 透明LEDディスプレイ" loading="lazy" width="322" height="461"><figcaption>優秀製品指定</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="cert-group reveal" style="margin-top:44px;">
+        <h3 class="cert-group__title">試験成績書</h3>
+        <div class="cert-grid">
+          <figure class="cert"><img src="../assets/img/test-ipx7.jpg" alt="試験成績書 — IPX7防水" loading="lazy" width="321" height="461"><figcaption>IPX7 防水</figcaption></figure>
+          <figure class="cert"><img src="../assets/img/test-thermal-shock.jpg" alt="試験成績書 — 熱衝撃" loading="lazy" width="322" height="461"><figcaption>熱衝撃</figcaption></figure>
+          <figure class="cert"><img src="../assets/img/test-wind-load.jpg" alt="試験成績書 — 耐風圧" loading="lazy" width="322" height="461"><figcaption>耐風圧</figcaption></figure>
+          <figure class="cert"><img src="../assets/img/test-vibration.jpg" alt="試験成績書 — 振動" loading="lazy" width="321" height="461"><figcaption>振動</figcaption></figure>
+          <figure class="cert"><img src="../assets/img/test-weathering.jpg" alt="試験成績書 — 促進耐候" loading="lazy" width="321" height="461"><figcaption>促進耐候</figcaption></figure>
+          <figure class="cert"><img src="../assets/img/test-flammability.jpg" alt="試験成績書 — 難燃" loading="lazy" width="321" height="461"><figcaption>難燃</figcaption></figure>
+          <figure class="cert"><img src="../assets/img/test-hot-humid.jpg" alt="試験成績書 — 高温・高湿" loading="lazy" width="322" height="461"><figcaption>高温・高湿</figcaption></figure>
+          <figure class="cert"><img src="../assets/img/test-salt-spray.jpg" alt="試験成績書 — 耐塩水" loading="lazy" width="322" height="461"><figcaption>耐塩水</figcaption></figure>
+          <figure class="cert"><img src="../assets/img/test-sand.jpg" alt="試験成績書 — 砂塵耐久" loading="lazy" width="321" height="461"><figcaption>砂塵耐久</figcaption></figure>
+          <figure class="cert"><img src="../assets/img/cert-guide-sign.jpg" alt="試験成績書 — 案内電光板" loading="lazy" width="321" height="461"><figcaption>案内電光板</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="cert-docs reveal">
+        <h3>保有している事業証明書類</h3>
+        <ul class="cert-docs__list">
+          <li>事業者登録証</li>
+          <li>中小企業確認書</li>
+          <li>工場登録証明書</li>
+          <li>直接生産証明書 — 案内電光板</li>
+          <li>直接生産証明書 — 景観照明器具</li>
+          <li>産業デザイン専門会社（総合）</li>
+          <li>屋外広告業登録証</li>
+          <li>KS Q ISO 9001</li>
+          <li>映像物製作業 届出証</li>
+          <li>ソフトウェア事業者登録証</li>
+        </ul>
+        <p class="cert-docs__note">認証書と試験成績書は供給製品を基準としたもので、発注・入札の際には最新の原本を併せて提出します。証明書類の全文は <a href="mailto:fastid1004@naver.com">fastid1004@naver.com</a> までご請求ください。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================ 6-2. 素材・調達 -->
+  <section class="section" id="materials">
+    <div class="shell">
+      <div class="section-head reveal">
+        <span class="eyebrow">Materials &amp; sourcing</span>
+        <h2>素材はガラス・合わせフィルム・回路・駆動の四つに整理されます</h2>
+        <p>合わせガラスLEDは、どれか一つの部品が良ければ完成するものではありません。ガラスと合わせフィルム、透明回路、LEDモジュールと駆動ボードが共にかみ合う必要があり、その間の調達が現場の日程を左右します。</p>
+      </div>
+
+      <div class="grid grid--4 reveal" style="margin-top:40px;">
+        <div class="card" style="padding:24px;">
+          <h3 style="font-size:17px;">ガラス</h3>
+          <p style="margin-top:10px; color:var(--muted); font-size:14.5px; line-height:1.8;">建築用安全ガラスの構成。透明・グレー・ブロンズなどの色と厚み、強化・合わせの仕様を現場の荷重条件に合わせて決めます。</p>
+        </div>
+        <div class="card" style="padding:24px;">
+          <h3 style="font-size:17px;">合わせフィルム・レジン</h3>
+          <p style="margin-top:10px; color:var(--muted); font-size:14.5px; line-height:1.8;">PVB・SGP合わせフィルムとレジン（RESIN）工程。ガラスの間にLED層を入れ、一体化する合わせ条件を扱います。</p>
+        </div>
+        <div class="card" style="padding:24px;">
+          <h3 style="font-size:17px;">透明回路・LED</h3>
+          <p style="margin-top:10px; color:var(--muted); font-size:14.5px; line-height:1.8;">回路パターンとLEDパッケージ、ピッチ配列。透過率と解像度を併せて見ながら素子を選びます。</p>
+        </div>
+        <div class="card" style="padding:24px;">
+          <h3 style="font-size:17px;">駆動・制御</h3>
+          <p style="margin-top:10px; color:var(--muted); font-size:14.5px; line-height:1.8;">駆動ボードと送受信カード、映像プロセッサの連携。パネル構成に合わせて制御系統も一緒に設計します。</p>
+        </div>
+      </div>
+
+      <div class="china-note reveal">
+        <h3>中国の素材・特殊ガラスの調達と技術支援</h3>
+        <p>素材分野で中国からの調達が必要な場合は、中国担当へ直接ご連絡ください。フィルム・回路・LEDモジュールなどの素材仕様と供給日程を、中国語と韓国語で併せて確認します。</p>
+        <ul>
+          <li>中国国内の特殊素材・特殊ガラスの調達</li>
+          <li>物流・通関・技術通訳での対応</li>
+          <li>中国国内の企業のための海外進出マーケティング</li>
+          <li>認証および特許に関する技術助言</li>
+        </ul>
+        <p style="margin-top:14px;"><a class="cn-mail" href="mailto:sy.jin@lollapa.cn">sy.jin@lollapa.cn</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================== 7. 光害と許認可 -->
+  <section class="section">
+    <div class="shell">
+      <div class="split split--media-wide">
+        <div class="reveal">
+          <span class="eyebrow">Permit &amp; light pollution</span>
+          <h2 style="font-size:clamp(24px,3vw,34px);">明るさと点灯時間は設計の一部です</h2>
+          <div class="prose" style="margin-top:22px;">
+            <p>「人工照明による光害防止法」は、照明環境管理区域の対象照明に光放射許容基準を定めており、自治体がより厳しい基準を定めることができます。メディアファサードの明るさと点灯時間は、この基準の中で設計する必要があります。</p>
+            <p>設計段階では、昼間・夜間の輝度と時間帯別の減光計画、点灯・消灯時間と自動制御の方式、近隣の住宅や道路へ向かう光の影響、速い点滅や急な画面切替を減らすコンテンツ計画を、併せて用意しておくのがよいです。</p>
+          </div>
+          <ul class="checklist" style="margin-top:24px;">
+            <li><strong>屋外広告物</strong> — 広告・宣伝が目的なら、許可・届出の対象かを先に確認します。ガラス窓の内側に設置する透明LEDも、窓利用広告物に該当する場合があります。</li>
+            <li><strong>景観・公共デザイン審議</strong> — 景観・メディアアートが目的なら、自治体の照明・景観審議の対象かを確認します。</li>
+            <li><strong>用途地域・条例</strong> — 電光類・デジタル広告物は住居地域などで制限が定められており、所在地の用途地域と地区単位計画を併せて確認する必要があります。</li>
+            <li><strong>建築・工作物</strong> — 建築物と切り離して建てる高さ4m超の広告塔・広告板は、建築法上の届出対象です。</li>
+            <li><strong>道路・河川</strong> — 道路区域や河川区域を占用する場合は、管理者の許可を検討します。</li>
+          </ul>
+          <p style="margin-top:24px;">
+            <a class="link-arrow" href="https://blog.naver.com/fastid1004/224470427799" target="_blank" rel="noopener">外壁設置許可 5段階チェックの原文を見る</a>
+          </p>
+        </div>
+        <figure class="reveal">
+          <img src="../assets/img/case-sian-joycity-dusk.jpg" alt="夕暮れにガラスファサードへ映像が表示される様子" loading="lazy">
+          <figcaption>非整形のガラスファサードに実装されたメディアガラス。明るさとコンテンツの切替速度は、周辺環境と併せて検討します。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================== CTA -->
+  <section class="section section--tight">
+    <div class="shell">
+      <div class="cta-band reveal">
+        <div>
+          <h2>ピッチと明るさ、どこから決めればいいか分からないとき</h2>
+          <p>設置場所と視距離、表示するコンテンツだけお知らせいただければ、検討範囲を絞り込みます。過剰な仕様で予算を使わないよう、まず確認します。</p>
+        </div>
+        <div class="cta-band__actions">
+          <a class="btn btn--primary" href="mailto:fastid1004@naver.com">メールで相談</a>
+          <a class="btn btn--ghost" href="contact.html">お問い合わせ案内</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><span class="dot" aria-hidden="true"></span>LOLLAPA</a>
+        <p>LOLLAPA（Lightscape Lab）— 透明LEDの開発と素材、設計技術を提供します。合わせガラスLED・フィルム型透明LED・メディア手すり・夜景照明。</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:fastid1004@naver.com">fastid1004@naver.com<small>韓国・グローバル</small></a></li>
+          <li><a href="mailto:sy.jin@lollapa.cn">sy.jin@lollapa.cn<small>中国事業・調達</small></a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Links</h4>
+        <ul>
+          <li><a href="technology.html">技術・製品</a></li>
+          <li><a href="cases.html">施工事例</a></li>
+          <li><a href="contact.html">会社紹介・お問い合わせ</a></li>
+          <li><a href="https://blog.naver.com/fastid1004" target="_blank" rel="noopener">ブログ・技術資料室</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> LOLLAPA. All rights reserved.</span>
+      <span>掲載している現場写真は、実際の施工・稼働現場で撮影したものです。</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

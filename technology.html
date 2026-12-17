@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>기술·제품 | LOLLAPA — 접합유리 LED와 필름형 투명 LED</title>
+<meta name="description" content="투명 접합유리 LED와 필름형 투명 LED의 구조 차이, 픽셀 피치(P4~P40)와 시청 거리 계산, 곡면 대응, 영상제어 시스템, 빛공해 기준까지 설계에 필요한 기술 기준을 정리했습니다.">
+<link rel="canonical" href="https://lollapa.co.kr/technology.html">
+<link rel="alternate" hreflang="ko" href="https://lollapa.co.kr/technology.html">
+<link rel="alternate" hreflang="en" href="https://lollapa.co.kr/en/technology.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://lollapa.co.kr/zh/technology.html">
+<link rel="alternate" hreflang="ja" href="https://lollapa.co.kr/ja/technology.html">
+<link rel="alternate" hreflang="x-default" href="https://lollapa.co.kr/technology.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="LOLLAPA">
+<meta property="og:title" content="기술·제품 | 접합유리 LED와 필름형 투명 LED">
+<meta property="og:description" content="두 방식의 구조 차이, 픽셀 피치와 시청 거리, 곡면 대응, 제어 시스템, 빛공해 기준을 정리했습니다.">
+<meta property="og:url" content="https://lollapa.co.kr/technology.html">
+<meta property="og:image" content="https://lollapa.co.kr/assets/img/content-curved-film-mockup.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="shell">
+    <a class="brand" href="index.html" aria-label="LOLLAPA — 홈"><img src="assets/img/logo-lollapa.svg" alt="LOLLAPA" width="119" height="34"></a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="메뉴 열기">
+      <span aria-hidden="true"></span>
+    </button>
+
+    <nav class="nav" id="primary-nav" aria-label="주요 메뉴">
+      <a href="technology.html" aria-current="page">기술·제품</a>
+      <a href="cases.html">시공사례</a>
+      <a href="contact.html">회사소개·문의</a>
+      <a class="header-phone header-mail" href="mailto:fastid1004@naver.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18c.6 0 1 .4 1 1v11c0 .6-.4 1-1 1H3c-.6 0-1-.4-1-1v-11c0-.6.4-1 1-1zm9 7.2 7.7-5.2H4.3L12 12.7zm0 2.2L4 10.2v6.3h16v-6.3l-8 4.7z"/></svg>
+        fastid1004@naver.com
+      </a>
+      <div class="lang-switch" role="group" aria-label="언어 선택">
+        <a href="technology.html" hreflang="ko" lang="ko" aria-current="true">KR</a>
+        <a href="en/technology.html" hreflang="en" lang="en">EN</a>
+        <a href="zh/technology.html" hreflang="zh-Hans" lang="zh-CN">中文</a>
+        <a href="ja/technology.html" hreflang="ja" lang="ja">日本語</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="shell">
+      <nav class="crumbs" aria-label="현재 위치">
+        <a href="index.html">홈</a><span>/</span><span>기술·제품</span>
+      </nav>
+      <h1>유리에 영상을 넣는 두 가지 방법,<br>그리고 그 차이를 정하는 숫자들</h1>
+      <p>투명 LED는 제품 이름보다 구조와 조건이 중요합니다. 어떤 방식으로 유리에 LED를 넣는지, 얼마나 촘촘하게 배치하는지, 어디서 보는지에 따라 결과가 달라집니다. LOLLAPA는 이 구조와 소재, 배선·구동 설계를 직접 다루며, 발주처와 설계 담당자가 견적서를 검토할 때 확인할 기준을 이 페이지에 정리했습니다.</p>
+    </div>
+  </section>
+
+  <!-- ============================================== 1. 접합유리 LED -->
+  <section class="section">
+    <div class="shell">
+      <div class="split split--media-wide">
+        <div class="reveal">
+          <span class="eyebrow">Technology 01</span>
+          <h2 style="font-size:clamp(24px,3vw,34px);">접합유리 LED — 유리 자체가 화면이 되는 구조</h2>
+          <div class="prose" style="margin-top:22px;">
+            <p>접합유리 LED는 두 장 이상의 유리 사이에 LED 소자와 투명 회로를 배치하고, 레진(RESIN) 또는 PVB·SGP 같은 건축용 접합필름으로 일체화한 <strong>건축자재 안전유리 형태의 디스플레이</strong>입니다.</p>
+            <p>LED가 외부에 직접 노출되지 않기 때문에 빗물과 먼지, 충격으로부터 소자를 보호하는 데 유리하고, 별도의 전광판 하우징을 덧대지 않아도 됩니다. 영상이 꺼지면 유리 너머의 배경이 그대로 보이고, 켜지면 유리면 전체가 화면이 됩니다.</p>
+            <p>건축용 접합유리는 수십 년간 건축물과 자동차 산업에서 쓰여 온 공정입니다. 그래서 커튼월, 난간, 캐노피, 스카이브릿지처럼 <strong>건축 구조물의 일부로 쓰이는 자리</strong>에 적용하기 좋습니다.</p>
+          </div>
+        </div>
+        <figure class="reveal">
+          <img src="assets/img/content-led-array.jpg" alt="제작 과정에서 배열을 확인하는 접합유리 LED 패널" loading="lazy">
+          <figcaption>제작 단계에서 배열과 회로를 확인하는 LED 패널. 접합 전 공정에서 픽셀 간격과 배선이 확정됩니다.</figcaption>
+        </figure>
+      </div>
+
+      <figure class="reveal" style="margin:46px auto 0; max-width:900px;">
+        <img src="assets/img/content-curtainwall-install.jpg" alt="유리 커튼월 공사 현장에서 흡착 장비로 대형 유리 패널을 설치하는 작업자들" loading="lazy" width="900" height="600" style="width:100%; height:auto; border-radius:var(--radius);">
+        <figcaption style="margin-top:12px; color:var(--muted); font-size:12.5px; line-height:1.6;">비정형 유리 파사드에 접합유리 LED 패널을 흡착 장비로 올려 고정하는 시공 현장. 패널마다 크기와 각도가 달라, 제작도면을 기준으로 현장에서 위치를 잡습니다.</figcaption>
+      </figure>
+      <figure class="shot shot--169 reveal" style="margin:44px auto 0; max-width:900px;">
+        <div class="shot__frame">
+          <img src="assets/img/panel-test-array.jpg" alt="네 장의 투명 접합유리 LED 패널을 이어 붙여 점등한 검사 장면" loading="lazy" width="1200" height="675">
+        </div>
+        <figcaption>접합유리 LED 패널 4장을 이어 점등한 검사 장면. 유리 안쪽 LED 배열과 표출 상태를 실제 구동으로 확인합니다.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================================================ 2. 방식 비교 표 -->
+  <section class="section section--paper">
+    <div class="shell">
+      <div class="section-head reveal">
+        <span class="eyebrow">Comparison</span>
+        <h2>접합유리형과 필름형, 무엇이 다른가</h2>
+        <p>두 제품 모두 투명한 유리에 영상을 표현하지만, 디스플레이가 유리와 <strong>일체인지</strong> 아니면 유리에 <strong>붙어 있는지</strong>가 다릅니다. 이 차이가 내구성과 적용 가능한 현장을 갈라놓습니다.</p>
+      </div>
+
+      <div class="table-wrap reveal" style="margin-top:36px;">
+        <table>
+          <caption>접합유리 LED와 필름형 투명 LED 비교 (일반적인 적용 기준)</caption>
+          <thead>
+            <tr>
+              <th scope="col">구분</th>
+              <th scope="col">접합유리 LED</th>
+              <th scope="col">필름형 투명 LED</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">기본 개념</th>
+              <td>유리 자체가 디스플레이</td>
+              <td>기존 유리에 디스플레이를 부착</td>
+            </tr>
+            <tr>
+              <th scope="row">LED 위치</th>
+              <td>두 장의 유리 사이에 밀봉</td>
+              <td>필름 표면에 형성, 보호층으로 피복</td>
+            </tr>
+            <tr>
+              <th scope="row">내구성</th>
+              <td>유리가 깨지지 않는 한 외부 환경과 차단</td>
+              <td>보호층이 있어도 외부 환경의 영향을 받음</td>
+            </tr>
+            <tr>
+              <th scope="row">시공 방식</th>
+              <td>유리 제작·반입·고정까지 공정 필요</td>
+              <td>기존 유리면에 부착, 유리 교체 불필요</td>
+            </tr>
+            <tr>
+              <th scope="row">곡면</th>
+              <td>평면 중심 (성형·프레임 검토 필요)</td>
+              <td>곡면 유리에 밀착 시공 가능</td>
+            </tr>
+            <tr>
+              <th scope="row">적합한 현장</th>
+              <td>미디어파사드, 공공·문화시설, 교량, 장기 운영 시설</td>
+              <td>실내 쇼윈도, 로비, 전시·단기 프로젝트, 곡면부</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="split" style="margin-top:56px;">
+        <figure class="reveal">
+          <img src="assets/img/case-mokpo-film-interior.jpg" alt="실내에서 바라본 필름형 투명 LED 부착면 — 필름 사이로 외부 조경이 그대로 보인다" loading="lazy">
+          <figcaption>필름형은 유리에 붙이는 방식이라 기존 창호를 그대로 활용할 수 있습니다. 사진은 목포 미디어박스 내부에서 본 P12 필름 부착면입니다.</figcaption>
+        </figure>
+        <div class="reveal">
+          <h3 style="font-size:22px;">현장에 따라 답이 달라집니다</h3>
+          <p style="margin-top:14px; color:var(--muted); font-size:15.5px; line-height:1.85;">
+            장기간 운영되는 미디어파사드와 공공시설에는 접합유리형이, 실내 중심의 단기 프로젝트나 곡면·기존 유리를 그대로 쓰는 현장에는 필름형이 적합합니다.
+            한 현장에서 두 방식을 함께 쓰는 구성도 가능합니다.
+          </p>
+          <ul class="checklist" style="margin-top:22px;">
+            <li><strong>필름형 예시</strong> — 단양 시루섬 생태탐방교 P8(실내 부착형), 목포종합경기장 미디어박스 P12</li>
+            <li><strong>접합유리형 예시</strong> — 부산 영화의전당 미디어큐브, 부암융복합멀티센터 외벽</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================== 3. 피치와 시청거리 -->
+  <section class="section">
+    <div class="shell">
+      <div class="section-head reveal">
+        <span class="eyebrow">Pixel pitch</span>
+        <h2>P값은 성능 등급이 아니라 보는 거리에 맞춘 선택지입니다</h2>
+        <p>피치(Pitch)는 LED 소자와 소자 사이 중심 간격을 mm로 표기한 값입니다. P6은 6mm, P20은 20mm 간격입니다. 같은 크기라면 피치가 작을수록 픽셀이 많아 해상도가 높아지고, 투과율은 낮아집니다.</p>
+      </div>
+
+      <div class="table-wrap reveal" style="margin-top:36px;">
+        <table>
+          <caption>시청 거리와 공간에 따른 피치 검토 범위 — 최소 시청 거리 = 피치(mm) × 1m, 최적 감상 거리 = 피치(mm) × 1.5~2m</caption>
+          <thead>
+            <tr>
+              <th scope="col">피치 규격</th>
+              <th scope="col">검토할 공간</th>
+              <th scope="col">콘텐츠 검토 방향</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">P2 ~ P4</th>
+              <td>실내 사이니지, 쇼윈도<span class="sub">시청 거리 2~5m</span></td>
+              <td>세밀한 이미지와 문자, 제품 디테일</td>
+            </tr>
+            <tr>
+              <th scope="row">P6 · P8</th>
+              <td>로비, 보행형 미디어월, 실내 전시<span class="sub">시청 거리 6~12m</span></td>
+              <td>안내 영상, 포토존 콘텐츠</td>
+            </tr>
+            <tr>
+              <th scope="row">P10 · P12</th>
+              <td>중층부 커튼월, 보도육교 미디어난간<span class="sub">시청 거리 10~20m</span></td>
+              <td>투과성과 해상도의 균형</td>
+            </tr>
+            <tr>
+              <th scope="row">P15 · P16</th>
+              <td>도로 맞은편에서 보는 커튼월<span class="sub">시청 거리 15~30m</span></td>
+              <td>굵은 문자와 큰 형태의 그래픽</td>
+            </tr>
+            <tr>
+              <th scope="row">P20 · P25</th>
+              <td>광장, 대형 건축 파사드<span class="sub">시청 거리 30~40m</span></td>
+              <td>대형 미디어아트, 상징 이미지</td>
+            </tr>
+            <tr>
+              <th scope="row">P30 · P40</th>
+              <td>원거리에서 보는 초대형 외벽<span class="sub">시청 거리 30m 이상</span></td>
+              <td>빛의 패턴과 큰 움직임 중심</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid grid--2" style="margin-top:40px;">
+        <div class="reveal">
+          <h3 style="font-size:20px;">같은 면적이라도 픽셀 수는 크게 달라집니다</h3>
+          <p style="margin-top:12px; color:var(--muted); font-size:15px; line-height:1.8;">가로 6m, 세로 3m(18㎡) 화면에 같은 피치를 적용했을 때의 이론값입니다. 패널 이음부와 실제 배치는 제외한 수치입니다.</p>
+          <div class="table-wrap" style="margin-top:20px;">
+            <table>
+              <thead>
+                <tr><th scope="col">피치</th><th scope="col">화면 해상도</th><th scope="col">총 픽셀 수</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">P6</th><td>1,000 × 500</td><td>약 500,000</td></tr>
+                <tr><th scope="row">P10</th><td>600 × 300</td><td>약 180,000</td></tr>
+                <tr><th scope="row">P20</th><td>300 × 150</td><td>약 45,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="reveal">
+          <h3 style="font-size:20px;">투과율과의 역비례</h3>
+          <p style="margin-top:12px; color:var(--muted); font-size:15px; line-height:1.8;">촘촘한 피치(P3.9·P6)는 고해상도 표현에 유리하지만 단위면적당 LED와 배선이 늘어 투과율이 60~70% 수준으로 낮아집니다. 여유 있는 피치(P10·P15·P20)는 80~90% 이상을 확보해 자연 채광과 시야를 지킵니다. 대신 가까이서 보면 도트가 보입니다.</p>
+          <div class="note">
+            투과율은 LED 패키지 크기, 배선·기판 구조, 유리 구성에도 영향을 받습니다. “P15는 몇 퍼센트”처럼 단정하기보다 해당 모델의 측정 조건과 완성 패널 시험자료를 확인하는 것이 정확합니다.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================== 4. 곡면 대응 -->
+  <section class="section section--paper">
+    <div class="shell">
+      <div class="split">
+        <div class="reveal">
+          <span class="eyebrow">Curved glass</span>
+          <h2 style="font-size:clamp(24px,3vw,34px);">곡면 유리에도 화면을 붙일 수 있습니다</h2>
+          <div class="prose" style="margin-top:22px;">
+            <p>캐비닛형 LED는 두께와 무게 때문에 곡면에 밀착시키기 어렵고, 평면 유리 패널도 별도 곡면 성형과 프레임이 필요합니다. 그래서 곡면부는 조명으로 처리하고 화면은 평면에 넣는 타협이 반복돼 왔습니다.</p>
+            <p>필름형 투명 LED는 곡면 유리의 안쪽 면에 직접 부착합니다. 상·하단에 두꺼운 프레임을 덧대지 않아도 되고, 유리 라인이 그대로 살아 있습니다. 로비의 곡면 파티션, 아트리움을 감싸는 커튼월, 휘어진 쇼윈도에 적용할 수 있습니다.</p>
+            <p>곡면은 곡률 반경과 패널 분할, 배선 인출 위치를 먼저 확인해야 합니다. 목업·샘플 검토를 거쳐 곡률과 시인성을 확인한 뒤 본 시공 사양을 확정합니다.</p>
+          </div>
+        </div>
+        <figure class="reveal">
+          <img src="assets/img/content-curved-film-mockup.jpg" alt="곡면 유리 안쪽 면에 필름형 투명 LED를 부착한 목업" loading="lazy">
+          <figcaption>곡면 유리 한 면 전체를 화면으로 만든 P6 필름형 목업. 프레임 없이 유리 라인이 그대로 이어집니다.</figcaption>
+        </figure>
+      </div>
+
+      <div class="grid grid--3 reveal" style="margin-top:48px;">
+        <div class="card" style="border:none; background:transparent;">
+          <div class="card__media" style="border-radius:var(--radius); overflow:hidden;">
+            <img src="assets/img/content-curved-film-macro.jpg" alt="커브 유리에 부착된 필름형 LED의 근접 촬영" loading="lazy">
+          </div>
+          <div class="card__body" style="padding:18px 2px 0;">
+            <h3 style="font-size:17px;">곡률에 맞춘 밀착</h3>
+            <p>필름을 곡면에 직접 부착해 모서리가 뜨거나 이음부가 벌어지는 문제를 줄입니다.</p>
+          </div>
+        </div>
+        <div class="card" style="border:none; background:transparent;">
+          <div class="card__media" style="border-radius:var(--radius); overflow:hidden;">
+            <img src="assets/img/content-led-panel-product.jpg" alt="투명 LED 패널의 발광 상태 비교" loading="lazy">
+          </div>
+          <div class="card__body" style="padding:18px 2px 0;">
+            <h3 style="font-size:17px;">점등·소등 비교</h3>
+            <p>점등하면 화면, 소등하면 유리. 낮의 투명도와 밤의 선명함을 함께 확인합니다.</p>
+          </div>
+        </div>
+        <div class="card" style="border:none; background:transparent;">
+          <div class="card__media" style="border-radius:var(--radius); overflow:hidden;">
+            <img src="assets/img/content-transparent-display-room.jpg" alt="실내 공간에 설치된 투명 디스플레이" loading="lazy">
+          </div>
+          <div class="card__body" style="padding:18px 2px 0;">
+            <h3 style="font-size:17px;">실내 적용</h3>
+            <p>로비·쇼룸·전시장처럼 근거리에서 보는 공간은 P4~P10 구간을 검토합니다.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================ 5. 밝기와 제어 -->
+  <section class="section">
+    <div class="shell">
+      <div class="section-head reveal">
+        <span class="eyebrow">Brightness &amp; control</span>
+        <h2>밝기와 제어 시스템</h2>
+        <p>제품의 최대 밝기와 현장에서 허용되는 운영 밝기는 다릅니다. 어디에 설치하는지에 따라 필요한 밝기 기준이 달라지고, 그 밝기를 유지하는 장치가 영상제어 시스템입니다.</p>
+      </div>
+
+      <div class="split" style="margin-top:40px; align-items:start;">
+        <div class="reveal">
+          <div class="table-wrap">
+            <table>
+              <caption>설치 환경에 따른 밝기 검토 기준</caption>
+              <thead>
+                <tr><th scope="col">설치 환경</th><th scope="col">검토 밝기</th><th scope="col">비고</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">실내</th><td>1,000 ~ 2,500 nits</td><td>로비·쇼룸·전시장</td></tr>
+                <tr><th scope="row">옥외 (직사광선)</th><td>5,000 ~ 7,500 nits 이상</td><td>주간 시인성 확보</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="margin-top:16px; color:var(--muted); font-size:13.5px;">실제 현장의 밝기와 소비전력은 콘텐츠, 밝기 설정, 설치 방향, 주변 조도에 따라 달라집니다.</p>
+        </div>
+
+        <div class="reveal">
+          <h3 style="font-size:20px;">MCU — 화면의 두뇌</h3>
+          <p style="margin-top:12px; color:var(--muted); font-size:15px; line-height:1.8;">
+            영상 신호를 받아 LED 모듈과 미디어글라스에 맞게 분배하고, 해상도·색상·밝기·동기화·신호 안정성을 제어하는 장비입니다.
+            좋은 패널을 쓰더라도 제어 구성이 부실하면 화면 끊김, 색상 불균일, 부분 블랙아웃이 생깁니다.
+          </p>
+          <ul class="checklist" style="margin-top:20px;">
+            <li><strong>Novastar</strong> — 공공·대형 현장에서 검증 사례가 많고, 다중 출력과 백업 구성, 픽셀 단위 색상·밝기 보정에 강점이 있습니다.</li>
+            <li><strong>Colorlight</strong> — 가격 경쟁력과 고해상도 대응력이 있는 실속형 구성. 예산이 중요한 현장에 적합합니다.</li>
+            <li><strong>운영 기능</strong> — 실시간 송출, 예약 콘텐츠, 원격 콘텐츠 변경, 다수 화면 통합관리, 밝기·재생시간 제어, 상태 확인</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================= 6. 표준 모델 스펙 -->
+  <section class="section section--paper">
+    <div class="shell">
+      <div class="section-head reveal">
+        <span class="eyebrow">Specification</span>
+        <h2>접합유리 LED 표준 모델 예시</h2>
+        <p>표준 모델을 상하·좌우로 연결해 미디어월 전체 면적을 확장합니다. 아래 수치는 표준 모델 기준이며, 현장 조건에 따라 크기·두께·색상을 맞춤 제작합니다.</p>
+      </div>
+
+      <div class="table-wrap reveal" style="margin-top:36px;">
+        <table>
+          <caption>P6 접합유리 LED 표준 모델 — 실제 사양은 유리 크기, LED 배열, 현장 설계 조건에 따라 달라집니다</caption>
+          <tbody>
+            <tr><th scope="row">픽셀 피치</th><td>P6 (6mm)</td></tr>
+            <tr><th scope="row">표준 모델 크기</th><td>2,000 × 1,200mm</td></tr>
+            <tr><th scope="row">유리 구성</th><td>6T 유리 + 2.5T LED Layer + 6T 유리</td></tr>
+            <tr><th scope="row">전체 두께</th><td>약 14.5mm</td></tr>
+            <tr><th scope="row">LED 수량</th><td>P6 배열 기준 약 66,600개</td></tr>
+            <tr><th scope="row">실험실 측정 밝기</th><td>최대 7,200 nits</td></tr>
+            <tr><th scope="row">최대 단일 유리 제작</th><td>약 4,000 × 1,500mm</td></tr>
+            <tr><th scope="row">중량 (예시)</th><td>6T + 2.28 PVB + 6T 구성 시 약 51kg/㎡ — 구조체 허용하중 검토 필요</td></tr>
+            <tr><th scope="row">투과율</th><td>모델에 따라 약 60% ~ 최대 95%</td></tr>
+            <tr><th scope="row">보호등급</th><td>스펙 기준 IP67 (전원 인입부·커넥터·제어반·프레임 접합부 포함 전체 방수 설계 필요)</td></tr>
+            <tr><th scope="row">제어 시스템</th><td>Novastar 기반 송신·수신 카드 및 영상 프로세서 연동</td></tr>
+            <tr><th scope="row">유리 색상</th><td>투명·그레이·브론즈·블루·그린 및 주문 색상 검토</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="reveal" style="margin-top:20px; color:var(--muted); font-size:13.5px;">
+        접합유리 LED는 유리 기술과 LED 기술, 회로·전원·제어 기술, 접합 공정, 건축 시공 기술이 동시에 맞물려야 하는 제품입니다. 고해상도 모델일수록 제작 난이도가 높아지므로, 샘플 검토와 시험자료 확인을 먼저 권합니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================== 8. AD-GLASS 스펙 -->
+  <section class="section" id="ad-glass">
+    <div class="shell">
+      <div class="section-head reveal">
+        <span class="eyebrow">AD-GLASS · Media facade</span>
+        <h2>접합유리형 미디어파사드 AD-GLASS — 실내 P4·P6·P8, 옥외 P15·P20·P30</h2>
+        <p>1,000 × 1,000mm 유리 한 장이 기본 모듈입니다. 피치가 촘촘할수록 해상도는 올라가고 투과율은 내려가므로, 보는 거리에 맞춰 실내는 P4~P8, 옥외는 P15~P30으로 나눠 제안합니다.</p>
+      </div>
+
+      <div class="table-wrap reveal" style="margin-top:44px;">
+        <table>
+          <caption>실내용 미디어파사드 — AD-GLASS P4 · P6 · P8 (유리 1,000 × 1,000mm 표준 모듈, LED 2 × 2mm)</caption>
+          <thead>
+            <tr>
+              <th scope="col">모델</th>
+              <th scope="col">LED 피치</th>
+              <th scope="col">LED 배열</th>
+              <th scope="col">LED 수량</th>
+              <th scope="col">투과율</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">AD-GLASS P4</th><td>4mm</td><td>250열 × 250행</td><td>62,500개</td><td>약 75.0%</td></tr>
+            <tr><th scope="row">AD-GLASS P6</th><td>6mm</td><td>166열 × 166행</td><td>27,556개</td><td>약 88.9%</td></tr>
+            <tr><th scope="row">AD-GLASS P8</th><td>8mm</td><td>125열 × 125행</td><td>15,625개</td><td>약 93.8%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap reveal" style="margin-top:28px;">
+        <table>
+          <caption>옥외용 미디어파사드 — AD-GLASS P15 · P20 · P30 (유리 1,000 × 1,000mm 표준 모듈, LED 2 × 2mm)</caption>
+          <thead>
+            <tr>
+              <th scope="col">모델</th>
+              <th scope="col">LED 피치</th>
+              <th scope="col">LED 배열</th>
+              <th scope="col">LED 수량</th>
+              <th scope="col">투과율</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">AD-GLASS P15</th><td>15mm</td><td>66열 × 66행</td><td>4,356개</td><td>약 98.2%</td></tr>
+            <tr><th scope="row">AD-GLASS P20</th><td>20mm</td><td>50열 × 50행</td><td>2,500개</td><td>약 99.0%</td></tr>
+            <tr><th scope="row">AD-GLASS P30</th><td>30mm</td><td>33열 × 33행</td><td>1,089개</td><td>약 99.6%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap reveal" style="margin-top:28px;">
+        <table>
+          <caption>설치 공간과 관람 거리에 따른 권장 피치 — 콘텐츠와 주변 밝기에 따라 조정합니다</caption>
+          <thead>
+            <tr>
+              <th scope="col">설치 공간</th>
+              <th scope="col">주 관람 거리</th>
+              <th scope="col">권장 피치</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">실내 로비</th><td>3~6m</td><td>P4~P6</td></tr>
+            <tr><th scope="row">보행자 공간</th><td>6~12m</td><td>P6~P10</td></tr>
+            <tr><th scope="row">광장·공원</th><td>10~25m</td><td>P10~P20</td></tr>
+            <tr><th scope="row">건축 외벽</th><td>20~50m</td><td>P20~P30</td></tr>
+            <tr><th scope="row">초대형 경관 파사드</th><td>40m 이상</td><td>P30~P40</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="spec-note reveal">
+        <p><strong>시야각 α = 2 × tan⁻¹ (H / 2D)</strong> — H는 화면 높이, D는 관람 거리입니다. 화면이 높을수록 같은 거리에서도 시야각이 커지므로 위 권장 피치는 화면 전체를 한 번에 보는 조건을 기준으로 잡았습니다.</p>
+        <p>P20(20mm) 기준 권장 최소 관람 거리는 약 20m입니다. 유리 크기·두께·색상과 모듈 분할은 현장 조건에 맞춰 제작하며, 시험성적과 인증은 아래 <a href="#certification">인증 및 시험성적</a>에서 확인하실 수 있습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================ 6-2. 소재·중국 소싱 -->
+  <section class="section" id="materials">
+    <div class="shell">
+      <div class="section-head reveal">
+        <span class="eyebrow">Materials &amp; sourcing</span>
+        <h2>소재는 유리·접합필름·회로·구동 네 갈래로 정리됩니다</h2>
+        <p>접합유리 LED는 어느 한 부품만 좋아서 완성되지 않습니다. 유리와 접합필름, 투명 회로, LED 모듈과 구동 보드가 함께 맞물려야 하고, 그 사이의 수급이 현장 일정을 좌우합니다.</p>
+      </div>
+
+      <div class="grid grid--4 reveal" style="margin-top:40px;">
+        <div class="card" style="padding:24px;">
+          <h3 style="font-size:17px;">유리</h3>
+          <p style="margin-top:10px; color:var(--muted); font-size:14.5px; line-height:1.8;">건축용 안전유리 구성. 투명·그레이·브론즈 등 색상과 두께, 강화·접합 사양을 현장 하중 조건에 맞춰 정합니다.</p>
+        </div>
+        <div class="card" style="padding:24px;">
+          <h3 style="font-size:17px;">접합필름·레진</h3>
+          <p style="margin-top:10px; color:var(--muted); font-size:14.5px; line-height:1.8;">PVB·SGP 접합필름과 레진(RESIN) 공정. 유리 사이에 LED 층을 넣고 일체화하는 접합 조건을 다룹니다.</p>
+        </div>
+        <div class="card" style="padding:24px;">
+          <h3 style="font-size:17px;">투명 회로·LED</h3>
+          <p style="margin-top:10px; color:var(--muted); font-size:14.5px; line-height:1.8;">회로 패턴과 LED 패키지, 피치 배열. 투과율과 해상도를 함께 보며 소자를 고릅니다.</p>
+        </div>
+        <div class="card" style="padding:24px;">
+          <h3 style="font-size:17px;">구동·제어</h3>
+          <p style="margin-top:10px; color:var(--muted); font-size:14.5px; line-height:1.8;">구동 보드와 송·수신 카드, 영상 프로세서 연동. 패널 구성에 맞춰 제어 계통을 함께 설계합니다.</p>
+        </div>
+      </div>
+
+      <div class="china-note reveal">
+        <h3>중국 소재·특수유리 소싱과 기술 지원</h3>
+        <p>소재 분야에서 중국 소싱이 필요한 경우 중국 담당자에게 직접 연락해 주세요. 필름·회로·LED 모듈 등 소재 사양과 수급 일정을 중국어·한국어로 함께 확인합니다.</p>
+        <ul>
+          <li>중국 내 특수 소재·특수유리 소싱</li>
+          <li>물류·통관·기술통역 대응</li>
+          <li>중국 내 회사를 위한 해외진출 마케팅</li>
+          <li>인증 및 특허 관련 기술자문</li>
+        </ul>
+        <p style="margin-top:14px;"><a class="cn-mail" href="mailto:sy.jin@lollapa.cn">sy.jin@lollapa.cn</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================== 7. 빛공해와 인허가 -->
+  <section class="section">
+    <div class="shell">
+      <div class="split split--media-wide">
+        <div class="reveal">
+          <span class="eyebrow">Permit &amp; light pollution</span>
+          <h2 style="font-size:clamp(24px,3vw,34px);">밝기와 점등시간은 설계의 일부입니다</h2>
+          <div class="prose" style="margin-top:22px;">
+            <p>「인공조명에 의한 빛공해 방지법」은 조명환경관리구역의 적용 대상 조명에 빛방사허용기준을 두고 있고, 지자체가 더 엄격한 기준을 정할 수 있습니다. 미디어파사드의 밝기와 점등시간은 이 기준 안에서 설계해야 합니다.</p>
+            <p>설계 단계에서는 주간·야간 밝기와 시간대별 감광 계획, 점등·소등 시간과 자동제어 방식, 인근 주택과 도로로 향하는 빛의 영향, 빠른 점멸과 급격한 화면 전환을 줄이는 콘텐츠 계획을 함께 준비하는 것이 좋습니다.</p>
+          </div>
+          <ul class="checklist" style="margin-top:24px;">
+            <li><strong>옥외광고물</strong> — 광고·홍보 목적이면 허가·신고 대상 여부를 먼저 확인합니다. 유리창 안쪽에 설치하는 투명 LED도 창문 이용 광고물에 해당할 수 있습니다.</li>
+            <li><strong>경관·공공디자인 심의</strong> — 경관·미디어아트 목적이면 지자체 조명·경관 심의 대상 여부를 확인합니다.</li>
+            <li><strong>용도지역·조례</strong> — 전광류·디지털광고물은 주거지역 등에서 제한이 규정되어 있어, 주소지의 용도지역과 지구단위계획을 함께 확인해야 합니다.</li>
+            <li><strong>건축·공작물</strong> — 건축물과 분리해 세우는 높이 4m 초과 광고탑·광고판은 건축법상 신고 대상입니다.</li>
+            <li><strong>도로·하천</strong> — 도로구역이나 하천구역을 점용하면 관리청 허가를 검토합니다.</li>
+          </ul>
+          <p style="margin-top:24px;">
+            <a class="link-arrow" href="https://blog.naver.com/fastid1004/224470427799" target="_blank" rel="noopener">외벽 설치 허가 5단계 체크 원문 보기</a>
+          </p>
+        </div>
+        <figure class="reveal">
+          <img src="assets/img/case-sian-joycity-dusk.jpg" alt="해질녘 유리 파사드에 미디어가 표출되는 모습" loading="lazy">
+          <figcaption>비정형 유리 파사드에 구현된 미디어글라스. 밝기와 콘텐츠 전환 속도는 주변 환경과 함께 검토합니다.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================== 9. 인증 및 시험성적 -->
+  <section class="section section--paper" id="certification">
+    <div class="shell">
+      <div class="section-head reveal">
+        <span class="eyebrow">Certification &amp; test reports</span>
+        <h2>KC 인증과 시험성적, 사업증빙</h2>
+        <p>공급하는 투명 LED 모듈은 KC 인증(P8·P12·P20)을 받았고, 방수(IPX7)와 열충격·내풍압·진동·촉진내후성·난연·고온고습·염수내식성·모래 내구성 시험성적을 갖추고 있습니다. 신제품(NEP) 인증과 혁신제품·우수제품 지정 자료도 함께 정리했습니다.</p>
+      </div>
+
+      <div class="cert-group reveal">
+        <h3 class="cert-group__title">KC 인증 · 제품 지정</h3>
+        <div class="cert-grid">
+          <figure class="cert"><img src="assets/img/cert-kc-p8.jpg" alt="KC 인증서 — Pitch 8mm 투명 LED 모듈" loading="lazy" width="321" height="461"><figcaption>KC 인증 · P8</figcaption></figure>
+          <figure class="cert"><img src="assets/img/cert-kc-p12.jpg" alt="KC 인증서 — Pitch 12mm 투명 LED 모듈" loading="lazy" width="321" height="461"><figcaption>KC 인증 · P12</figcaption></figure>
+          <figure class="cert"><img src="assets/img/cert-kc-p20.jpg" alt="KC 인증서 — Pitch 20mm 투명 LED 모듈" loading="lazy" width="321" height="461"><figcaption>KC 인증 · P20</figcaption></figure>
+          <figure class="cert"><img src="assets/img/cert-nep.jpg" alt="신제품(NEP) 인증서 — 필름형 투명 LED 디스플레이" loading="lazy" width="322" height="461"><figcaption>신제품 인증 (NEP)</figcaption></figure>
+          <figure class="cert"><img src="assets/img/cert-innovative.jpg" alt="혁신제품 지정서 — 투명 LED 디스플레이" loading="lazy" width="321" height="461"><figcaption>혁신제품 지정</figcaption></figure>
+          <figure class="cert"><img src="assets/img/cert-excellent.jpg" alt="우수제품 지정증서 — 투명 LED 디스플레이" loading="lazy" width="322" height="461"><figcaption>우수제품 지정</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="cert-group reveal" style="margin-top:44px;">
+        <h3 class="cert-group__title">시험성적서</h3>
+        <div class="cert-grid">
+          <figure class="cert"><img src="assets/img/test-ipx7.jpg" alt="시험성적서 — IPX7 방수" loading="lazy" width="321" height="461"><figcaption>IPX7 방수</figcaption></figure>
+          <figure class="cert"><img src="assets/img/test-thermal-shock.jpg" alt="시험성적서 — 열충격" loading="lazy" width="322" height="461"><figcaption>열충격</figcaption></figure>
+          <figure class="cert"><img src="assets/img/test-wind-load.jpg" alt="시험성적서 — 내풍압" loading="lazy" width="322" height="461"><figcaption>내풍압</figcaption></figure>
+          <figure class="cert"><img src="assets/img/test-vibration.jpg" alt="시험성적서 — 진동" loading="lazy" width="321" height="461"><figcaption>진동</figcaption></figure>
+          <figure class="cert"><img src="assets/img/test-weathering.jpg" alt="시험성적서 — 촉진내후성" loading="lazy" width="321" height="461"><figcaption>촉진내후성</figcaption></figure>
+          <figure class="cert"><img src="assets/img/test-flammability.jpg" alt="시험성적서 — 난연" loading="lazy" width="321" height="461"><figcaption>난연</figcaption></figure>
+          <figure class="cert"><img src="assets/img/test-hot-humid.jpg" alt="시험성적서 — 고온·고습" loading="lazy" width="322" height="461"><figcaption>고온 · 고습</figcaption></figure>
+          <figure class="cert"><img src="assets/img/test-salt-spray.jpg" alt="시험성적서 — 염수내식성" loading="lazy" width="322" height="461"><figcaption>염수내식성</figcaption></figure>
+          <figure class="cert"><img src="assets/img/test-sand.jpg" alt="시험성적서 — 모래 내구성" loading="lazy" width="321" height="461"><figcaption>모래 내구성</figcaption></figure>
+          <figure class="cert"><img src="assets/img/cert-guide-sign.jpg" alt="시험성적서 — 안내전광판" loading="lazy" width="321" height="461"><figcaption>안내전광판</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="cert-docs reveal">
+        <h3>보유 사업증빙서류</h3>
+        <ul class="cert-docs__list">
+          <li>사업자등록증</li>
+          <li>중소기업확인서</li>
+          <li>공장등록증명서</li>
+          <li>직접생산증명서 — 안내전광판</li>
+          <li>직접생산증명서 — 경관조명기구</li>
+          <li>산업디자인전문회사(종합)</li>
+          <li>옥외광고사업 등록증</li>
+          <li>KS Q ISO 9001</li>
+          <li>비디오물제작업 신고증</li>
+          <li>소프트웨어사업자 등록증</li>
+        </ul>
+        <p class="cert-docs__note">인증서와 시험성적서는 공급 제품 기준이며, 발주·입찰 시 최신 원본을 함께 제공합니다. 증빙서류 전문은 <a href="mailto:fastid1004@naver.com">fastid1004@naver.com</a>으로 요청해 주세요.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================== CTA -->
+  <section class="section section--tight">
+    <div class="shell">
+      <div class="cta-band reveal">
+        <div>
+          <h2>피치와 밝기, 어디서부터 정해야 할지 모르겠다면</h2>
+          <p>설치 위치와 보는 거리, 표출할 콘텐츠만 알려주시면 검토 범위를 좁혀 드립니다. 과한 사양으로 예산을 쓰지 않도록 먼저 확인합니다.</p>
+        </div>
+        <div class="cta-band__actions">
+          <a class="btn btn--primary" href="mailto:fastid1004@naver.com">이메일 상담</a>
+          <a class="btn btn--ghost" href="contact.html">문의 안내</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><span class="dot" aria-hidden="true"></span>LOLLAPA</a>
+        <p>LOLLAPA(Lightscape Lab) — 투명 LED의 개발과 소재, 설계 기술을 제공합니다. 접합유리 LED · 필름형 투명 LED · 미디어난간 · 야간경관조명.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:fastid1004@naver.com">fastid1004@naver.com<small>한국·글로벌 문의</small></a></li>
+          <li><a href="mailto:sy.jin@lollapa.cn">sy.jin@lollapa.cn<small>중국 사업·소싱</small></a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Links</h4>
+        <ul>
+          <li><a href="technology.html">기술·제품</a></li>
+          <li><a href="cases.html">시공사례</a></li>
+          <li><a href="contact.html">회사소개·문의</a></li>
+          <li><a href="https://blog.naver.com/fastid1004" target="_blank" rel="noopener">블로그 · 기술자료실</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> LOLLAPA. All rights reserved.</span>
+      <span>사이트의 현장 사진은 실제 시공·운영 현장을 촬영한 것입니다.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

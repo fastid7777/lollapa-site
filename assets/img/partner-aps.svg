@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" xmlns="http://www.w3.org/2000/svg" width="182" height="70" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:stDim="http://ns.adobe.com/xap/1.0/sType/Dimensions#" xmlns:x="adobe:ns:meta/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmlns:xmpG="http://ns.adobe.com/xap/1.0/g/" xmlns:xmpGImg="http://ns.adobe.com/xap/1.0/g/img/" xmlns:xmpTPg="http://ns.adobe.com/xap/1.0/t/pg/" viewBox="0 0 182 70">
+  <!-- Generator: Adobe Illustrator 30.3.0, SVG Export Plug-In . SVG Version: 2.1.3 Build 182)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: url(#linear-gradient2);
+      }
+
+      .st1 {
+        fill: #002b49;
+      }
+
+      .st2 {
+        fill: url(#linear-gradient1);
+      }
+
+      .st3 {
+        fill: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="0" y1="30.7" x2="30.3" y2="30.7" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#002b49"/>
+      <stop offset="1" stop-color="#131e29"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient1" x1="7.8" y1="28.2" x2="39.2" y2="28.2" gradientTransform="translate(-6.1 7.1) rotate(2)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5d9632"/>
+      <stop offset="1" stop-color="#c0d72f"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient2" x1="15.1" y1="52.6" x2="15.1" y2="44.8" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".3" stop-color="#f8f8f8"/>
+      <stop offset=".6" stop-color="#e4e4e4"/>
+      <stop offset="1" stop-color="#c9c9c9"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <path class="st3" d="M15.4,12c0-.1-.2-.2-.3-.2s-.3,0-.3.2L0,49.1c0,.2,0,.4.2.4.2,0,.4,0,.4-.2l14.4-27.6,14.5,27.6c0,.1.2.2.3.2s0,0,.1,0c.2,0,.2-.3.2-.4L15.4,12Z"/>
+    <path class="st2" d="M29.2,27.2c1.8,1.6.8,5.9-2.3,11.1,4.9-6.9,6.9-13,4.6-15.1-3.1-2.7-12.7,2.8-21.4,12.2C5.4,40.4,2,45.4.2,49.5c1.9-3.1,4.5-6.6,7.7-10,8.7-9.4,18.3-15,21.2-12.4Z"/>
+    <path class="st0" d="M15.1,46.3C7.9,46.3,1.8,48.6,0,51.7h30.3c-1.8-3.1-7.9-5.4-15.1-5.4Z"/>
+  </g>
+  <g>
+    <g>
+      <path class="st1" d="M67.7,39.4c0,.4,0,.8,0,1.1,0,.3.2.6.4.8.2.2.4.4.7.5.3.1.7.2,1.2.2s1-.2,1.5-.5c.4-.3.7-.9.7-1.6s0-.7-.2-1c-.1-.3-.3-.5-.5-.8-.2-.2-.6-.4-1-.6-.4-.2-.9-.4-1.5-.6-.8-.3-1.5-.5-2-.8-.6-.3-1.1-.7-1.4-1.1-.4-.4-.7-.9-.9-1.4-.2-.5-.3-1.1-.3-1.9,0-1.7.5-3,1.5-3.8,1-.8,2.3-1.2,4-1.2s1.5,0,2.2.3c.7.2,1.2.4,1.7.8.5.4.9.9,1.1,1.4.3.6.4,1.3.4,2.1v.5h-3.4c0-.8-.1-1.4-.4-1.9-.3-.4-.8-.7-1.5-.7s-.7,0-1,.2c-.3.1-.5.3-.6.4-.2.2-.3.4-.3.6,0,.2,0,.5,0,.7,0,.5.1,1,.3,1.3.2.4.7.7,1.5,1l2.7,1.2c.7.3,1.2.6,1.7.9.4.3.8.6,1,1,.3.4.4.8.5,1.2,0,.4.1.9.1,1.4,0,1.8-.5,3.1-1.6,3.9-1.1.8-2.6,1.2-4.5,1.2s-3.4-.4-4.3-1.3c-.9-.8-1.3-2.1-1.3-3.6v-.7h3.6v.5Z"/>
+      <g>
+        <path class="st1" d="M46.7,27.1l4.6,17.2h-3.6l-.8-3.6h-4.6l-.8,3.6h-3.6l4.6-17.2h4.3ZM46.2,37.8l-1.7-7.7h0l-1.7,7.7h3.4Z"/>
+        <path class="st1" d="M58.5,27.1c.9,0,1.6.1,2.2.4.6.3,1.1.7,1.5,1.2.4.5.6,1,.8,1.6.2.6.2,1.2.2,1.9s-.1,1.7-.4,2.3c-.3.7-.6,1.2-1.1,1.6-.5.4-1,.7-1.7.9-.7.2-1.4.3-2.2.3h-1.9v6.9h-3.5v-17.2h6.1ZM57.4,34.8c.7,0,1.2-.2,1.7-.6.4-.4.6-1.1.6-2s-.2-1.5-.6-2c-.4-.4-1-.7-1.9-.7h-1.4v5.2h1.5Z"/>
+      </g>
+    </g>
+    <g>
+      <path class="st1" d="M83.7,27.4h3.5v17.2h-3.5v-17.2Z"/>
+      <path class="st1" d="M92.8,31.6v1.5h0c.4-.6.8-1.1,1.4-1.4.6-.3,1.2-.4,1.9-.4,1.1,0,1.9.3,2.4.9.6.6.9,1.5.9,2.8v9.6h-3.3v-8.9c0-.7-.1-1.1-.3-1.4-.2-.3-.6-.4-1.1-.4-1.2,0-1.8.7-1.8,2.1v8.6h-3.3v-12.9h3.2Z"/>
+      <path class="st1" d="M104.8,31.6v1.5h0c.4-.6.8-1.1,1.4-1.4.6-.3,1.2-.4,1.9-.4,1.1,0,1.9.3,2.4.9.6.6.9,1.5.9,2.8v9.6h-3.3v-8.9c0-.7-.1-1.1-.3-1.4-.2-.3-.6-.4-1.1-.4-1.2,0-1.8.7-1.8,2.1v8.6h-3.3v-12.9h3.2Z"/>
+      <path class="st1" d="M113.5,35.1c.2-.8.5-1.6.9-2.1.4-.6.9-1,1.6-1.3.6-.3,1.4-.4,2.4-.4,1,0,1.8.1,2.5.4.7.3,1.2.7,1.6,1.3.4.6.7,1.3.8,2.1.2.8.2,1.8.2,3s0,2.1-.3,2.9c-.2.8-.5,1.6-.9,2.1-.4.6-.9,1-1.6,1.3-.6.3-1.4.4-2.4.4-1,0-1.8-.1-2.5-.4-.7-.3-1.2-.7-1.6-1.2-.4-.6-.7-1.3-.8-2.1-.2-.9-.2-1.8-.2-3s0-2.1.3-2.9ZM116.6,39.9c0,.6.1,1,.2,1.4.1.4.3.7.5.9.2.2.6.3,1,.3.7,0,1.1-.4,1.4-1.1.3-.7.4-1.9.4-3.5s-.1-2.8-.4-3.5c-.3-.7-.7-1.1-1.4-1.1s-.7.1-1,.3c-.2.2-.4.5-.5.9-.1.4-.2.9-.2,1.4,0,.6,0,1.2,0,1.8s0,1.3,0,1.8Z"/>
+      <path class="st1" d="M134.6,31.6l-3.2,12.9h-3.8l-3.3-12.9h3.5l1.9,9.3h0l1.8-9.3h3.3Z"/>
+      <path class="st1" d="M135.8,35.2c0-.8.1-1.4.4-1.9.2-.5.6-.9,1-1.2.4-.3.9-.5,1.4-.7.6-.1,1.1-.2,1.8-.2,1,0,1.8,0,2.4.3.6.2,1.1.5,1.4.8.3.4.6.8.7,1.3.1.5.2,1,.2,1.6v6.8c0,.6,0,1.1,0,1.4s.2.7.3,1.1h-3.2c-.1-.2-.2-.4-.3-.7,0-.2-.1-.5-.2-.7h0c-.4.7-.8,1.1-1.3,1.3-.5.2-1.2.3-2,.3s-1.1-.1-1.5-.3c-.4-.2-.7-.5-1-.8-.2-.4-.4-.7-.5-1.2-.1-.4-.2-.9-.2-1.3s0-1.1.2-1.6c.1-.4.3-.8.6-1.1.3-.3.6-.6,1-.8.4-.2.9-.4,1.5-.6l1.9-.5c.5-.1.8-.3,1-.5.2-.2.3-.6.3-1s-.1-.9-.3-1.2c-.2-.3-.6-.4-1.2-.4s-.9.2-1.2.5c-.3.3-.4.7-.4,1.2v.4h-3v-.3ZM141.1,38.5c-.3.1-.5.2-.7.2-.7.1-1.2.4-1.4.7s-.4.8-.4,1.4,0,.9.3,1.3c.2.4.5.5,1,.5s.5,0,.7-.1c.2,0,.5-.2.7-.3.2-.2.4-.4.5-.6.1-.3.2-.6.2-.9v-2.5c-.2.2-.5.3-.7.4Z"/>
+      <path class="st1" d="M151.4,27.9v3.7h1.9v2.3h-1.9v7c0,.5,0,.9.2,1.1.2.2.5.3.9.3s.3,0,.4,0c.1,0,.2,0,.4,0v2.3c-.4,0-.7,0-1.1,0-.3,0-.7,0-1.1,0-.6,0-1.2,0-1.6-.1-.4,0-.7-.3-.9-.5-.2-.3-.4-.6-.4-1,0-.4-.1-1-.1-1.6v-7.4h-1.7v-2.3h1.7v-3.7h3.3Z"/>
+      <path class="st1" d="M157.9,27.2v2.8h-3.3v-2.8h3.3ZM157.9,31.6v12.9h-3.3v-12.9h3.3Z"/>
+      <path class="st1" d="M160.1,35.1c.2-.8.5-1.6.9-2.1.4-.6.9-1,1.6-1.3.6-.3,1.4-.4,2.4-.4,1,0,1.8.1,2.5.4.7.3,1.2.7,1.6,1.3.4.6.7,1.3.8,2.1.2.8.2,1.8.2,3s0,2.1-.3,2.9c-.2.8-.5,1.6-.9,2.1-.4.6-.9,1-1.6,1.3-.6.3-1.4.4-2.4.4-1,0-1.8-.1-2.5-.4-.7-.3-1.2-.7-1.6-1.2-.4-.6-.7-1.3-.8-2.1-.2-.9-.2-1.8-.2-3s0-2.1.3-2.9ZM163.2,39.9c0,.6.1,1,.2,1.4.1.4.3.7.5.9.2.2.6.3,1,.3.7,0,1.1-.4,1.4-1.1.3-.7.4-1.9.4-3.5s-.1-2.8-.4-3.5c-.3-.7-.7-1.1-1.4-1.1s-.7.1-1,.3c-.2.2-.4.5-.5.9-.1.4-.2.9-.2,1.4,0,.6,0,1.2,0,1.8s0,1.3,0,1.8Z"/>
+      <path class="st1" d="M175,31.6v1.5h0c.4-.6.8-1.1,1.4-1.4.6-.3,1.2-.4,1.9-.4,1.1,0,1.9.3,2.4.9.6.6.9,1.5.9,2.8v9.6h-3.3v-8.9c0-.7-.1-1.1-.3-1.4s-.6-.4-1.1-.4c-1.2,0-1.8.7-1.8,2.1v8.6h-3.3v-12.9h3.2Z"/>
+    </g>
+  </g>
+  <metadata>
+    <x:xmpmeta xmlns:x="adobe:ns:meta/">
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+        <rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:stDim="http://ns.adobe.com/xap/1.0/sType/Dimensions#" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmlns:xmpG="http://ns.adobe.com/xap/1.0/g/" xmlns:xmpGImg="http://ns.adobe.com/xap/1.0/g/img/" xmlns:xmpTPg="http://ns.adobe.com/xap/1.0/t/pg/">
+          <xmp:CreatorTool>Adobe Illustrator 30.3 (Windows)
+          </xmp:CreatorTool>
+          <xmp:CreateDate>2026-04-08T13:50:46+09:00
+          </xmp:CreateDate>
+          <xmp:Thumbnails>
+            <rdf:Alt>
+              <rdf:li rdf:parseType="Resource">
+                <xmpGImg:width>256
+                </xmpGImg:width>
+                <xmpGImg:height>56
+                </xmpGImg:height>
+                <xmpGImg:format>JPEG
+                </xmpGImg:format>
+                <xmpGImg:image>/9j/4AAQSkZJRgABAgEAAAAAAAD/7QAsUGhvdG9zaG9wIDMuMAA4QklNA+0AAAAAABAAAAAAAAEA
+AQAAAAAAAQAB/+4ADkFkb2JlAGTAAAAAAf/bAIQABgQEBAUEBgUFBgkGBQYJCwgGBggLDAoKCwoK
+DBAMDAwMDAwQDA4PEA8ODBMTFBQTExwbGxscHx8fHx8fHx8fHwEHBwcNDA0YEBAYGhURFRofHx8f
+Hx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8f/8AAEQgAOAEAAwER
+AAIRAQMRAf/EAaIAAAAHAQEBAQEAAAAAAAAAAAQFAwIGAQAHCAkKCwEAAgIDAQEBAQEAAAAAAAAA
+AQACAwQFBgcICQoLEAACAQMDAgQCBgcDBAIGAnMBAgMRBAAFIRIxQVEGE2EicYEUMpGhBxWxQiPB
+UtHhMxZi8CRygvElQzRTkqKyY3PCNUQnk6OzNhdUZHTD0uIIJoMJChgZhJRFRqS0VtNVKBry4/PE
+1OT0ZXWFlaW1xdXl9WZ2hpamtsbW5vY3R1dnd4eXp7fH1+f3OEhYaHiImKi4yNjo+Ck5SVlpeYmZ
+qbnJ2en5KjpKWmp6ipqqusra6voRAAICAQIDBQUEBQYECAMDbQEAAhEDBCESMUEFURNhIgZxgZEy
+obHwFMHR4SNCFVJicvEzJDRDghaSUyWiY7LCB3PSNeJEgxdUkwgJChgZJjZFGidkdFU38qOzwygp
+0+PzhJSktMTU5PRldYWVpbXF1eX1RlZmdoaWprbG1ub2R1dnd4eXp7fH1+f3OEhYaHiImKi4yNjo
++DlJWWl5iZmpucnZ6fkqOkpaanqKmqq6ytrq+v/aAAwDAQACEQMRAD8A9U4q7FXzh+ef5sXGj/mv
+5fgsXLW/lh1uL6JDT1JLkASxnt/vMeI8ORy/HC4+9pnPd9FWt1b3drDdWziW3uEWWGVejI4DKw+Y
+OUNyrirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdi
+qB13WLPRdFvtXvDxtbCCS4mp1KxqWoPc0oMIFlBNPgXWLrWPMOo6t5gnieVpJTdX8yglIzcSUUE9
+hybiuZvLZxOe76u/5xo84HXfy9TTZ5Od7oMn1R6/aMDVe3PyC1Qf6uYuUUXIxmw9YlliiTnK6xoO
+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
+                </xmpGImg:image>
+              </rdf:li>
+            </rdf:Alt>
+          </xmp:Thumbnails>
+          <xmpTPg:MaxPageSize rdf:parseType="Resource">
+            <stDim:w>182.000000
+            </stDim:w>
+            <stDim:h>70.000000
+            </stDim:h>
+            <stDim:unit>Pixels
+            </stDim:unit>
+          </xmpTPg:MaxPageSize>
+          <xmpTPg:NPages>1
+          </xmpTPg:NPages>
+          <xmpTPg:HasVisibleTransparency>False
+          </xmpTPg:HasVisibleTransparency>
+          <xmpTPg:HasVisibleOverprint>False
+          </xmpTPg:HasVisibleOverprint>
+          <xmpTPg:PlateNames>
+            <rdf:Seq>
+              <rdf:li>Cyan
+              </rdf:li>
+              <rdf:li>Magenta
+              </rdf:li>
+              <rdf:li>Yellow
+              </rdf:li>
+              <rdf:li>Black
+              </rdf:li>
+            </rdf:Seq>
+          </xmpTPg:PlateNames>
+          <xmpTPg:SwatchGroups>
+            <rdf:Seq>
+              <rdf:li rdf:parseType="Resource">
+                <xmpG:groupName>Default Swatch Group
+                </xmpG:groupName>
+                <xmpG:groupType>0
+                </xmpG:groupType>
+              </rdf:li>
+            </rdf:Seq>
+          </xmpTPg:SwatchGroups>
+          <dc:format>image/svg+xml
+          </dc:format>
+        </rdf:Description>
+      </rdf:RDF>
+    </x:xmpmeta>
+    <sfw xmlns="http://ns.adobe.com/SaveForWeb/1.0/">
+      <slices/>
+      <sliceSourceBounds x="0" y="18.25" width="181.6" height="39.99" bottomLeftOrigin="true"/>
+    </sfw>
+  </metadata>
+  <metadata><?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?>
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 10.0-c000 1.000000, 0000/00/00-00:00:00        ">
+   <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+      <rdf:Description rdf:about=""
+            xmlns:xmp="http://ns.adobe.com/xap/1.0/"
+            xmlns:xmpGImg="http://ns.adobe.com/xap/1.0/g/img/"
+            xmlns:xmpTPg="http://ns.adobe.com/xap/1.0/t/pg/"
+            xmlns:stDim="http://ns.adobe.com/xap/1.0/sType/Dimensions#"
+            xmlns:xmpG="http://ns.adobe.com/xap/1.0/g/"
+            xmlns:dc="http://purl.org/dc/elements/1.1/">
+         <xmp:CreatorTool>Adobe Illustrator 30.3 (Windows)</xmp:CreatorTool>
+         <xmp:CreateDate>2026-04-08T16:38:12+09:00</xmp:CreateDate>
+         <xmp:Thumbnails>
+            <rdf:Alt>
+               <rdf:li rdf:parseType="Resource">
+                  <xmpGImg:width>256</xmpGImg:width>
+                  <xmpGImg:height>56</xmpGImg:height>
+                  <xmpGImg:format>JPEG</xmpGImg:format>
+                  <xmpGImg:image>/9j/4AAQSkZJRgABAgEAAAAAAAD/7QAsUGhvdG9zaG9wIDMuMAA4QklNA+0AAAAAABAAAAAAAAEA&#xA;AQAAAAAAAQAB/+4ADkFkb2JlAGTAAAAAAf/bAIQABgQEBAUEBgUFBgkGBQYJCwgGBggLDAoKCwoK&#xA;DBAMDAwMDAwQDA4PEA8ODBMTFBQTExwbGxscHx8fHx8fHx8fHwEHBwcNDA0YEBAYGhURFRofHx8f&#xA;Hx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8f/8AAEQgAOAEAAwER&#xA;AAIRAQMRAf/EAaIAAAAHAQEBAQEAAAAAAAAAAAQFAwIGAQAHCAkKCwEAAgIDAQEBAQEAAAAAAAAA&#xA;AQACAwQFBgcICQoLEAACAQMDAgQCBgcDBAIGAnMBAgMRBAAFIRIxQVEGE2EicYEUMpGhBxWxQiPB&#xA;UtHhMxZi8CRygvElQzRTkqKyY3PCNUQnk6OzNhdUZHTD0uIIJoMJChgZhJRFRqS0VtNVKBry4/PE&#xA;1OT0ZXWFlaW1xdXl9WZ2hpamtsbW5vY3R1dnd4eXp7fH1+f3OEhYaHiImKi4yNjo+Ck5SVlpeYmZ&#xA;qbnJ2en5KjpKWmp6ipqqusra6voRAAICAQIDBQUEBQYECAMDbQEAAhEDBCESMUEFURNhIgZxgZEy&#xA;obHwFMHR4SNCFVJicvEzJDRDghaSUyWiY7LCB3PSNeJEgxdUkwgJChgZJjZFGidkdFU38qOzwygp&#xA;0+PzhJSktMTU5PRldYWVpbXF1eX1RlZmdoaWprbG1ub2R1dnd4eXp7fH1+f3OEhYaHiImKi4yNjo&#xA;+DlJWWl5iZmpucnZ6fkqOkpaanqKmqq6ytrq+v/aAAwDAQACEQMRAD8A9U4q7FXhH5v/AJkT6X+Z&#xA;WixWblofLzLNdxqac3uAPVT/AJEGg/1jlsI7Ncpbvc7a4gubeK5gcSQToskUg6MjjkpHzBypsVMV&#xA;dirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVQesapa&#xA;6TpN5qd0aW1lC88vjxjUtQe5pQYQLQS+LtUvNR1rUNR1iZGkkmka5u3UEqnqyUFT2HJgozJ5NHN9&#xA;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&#xA;KuxV2KuxV2KuxV2KuxV//9k=</xmpGImg:image>
+               </rdf:li>
+            </rdf:Alt>
+         </xmp:Thumbnails>
+         <xmpTPg:MaxPageSize rdf:parseType="Resource">
+            <stDim:w>182.000000</stDim:w>
+            <stDim:h>70.000000</stDim:h>
+            <stDim:unit>Pixels</stDim:unit>
+         </xmpTPg:MaxPageSize>
+         <xmpTPg:NPages>1</xmpTPg:NPages>
+         <xmpTPg:HasVisibleTransparency>False</xmpTPg:HasVisibleTransparency>
+         <xmpTPg:HasVisibleOverprint>False</xmpTPg:HasVisibleOverprint>
+         <xmpTPg:PlateNames>
+            <rdf:Seq>
+               <rdf:li>Cyan</rdf:li>
+               <rdf:li>Magenta</rdf:li>
+               <rdf:li>Yellow</rdf:li>
+               <rdf:li>Black</rdf:li>
+               <rdf:li>PANTONE 7547 C</rdf:li>
+               <rdf:li>PANTONE 7463 C</rdf:li>
+            </rdf:Seq>
+         </xmpTPg:PlateNames>
+         <xmpTPg:SwatchGroups>
+            <rdf:Seq>
+               <rdf:li rdf:parseType="Resource">
+                  <xmpG:groupName>Default Swatch Group</xmpG:groupName>
+                  <xmpG:groupType>0</xmpG:groupType>
+                  <xmpG:Colorants>
+                     <rdf:Seq>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>PANTONE 7463 C</xmpG:swatchName>
+                           <xmpG:type>SPOT</xmpG:type>
+                           <xmpG:tint>100.000000</xmpG:tint>
+                           <xmpG:mode>LAB</xmpG:mode>
+                           <xmpG:L>15.686300</xmpG:L>
+                           <xmpG:A>-6</xmpG:A>
+                           <xmpG:B>-24</xmpG:B>
+                        </rdf:li>
+                        <rdf:li rdf:parseType="Resource">
+                           <xmpG:swatchName>PANTONE 7547 C</xmpG:swatchName>
+                           <xmpG:type>SPOT</xmpG:type>
+                           <xmpG:tint>100.000000</xmpG:tint>
+                           <xmpG:mode>LAB</xmpG:mode>
+                           <xmpG:L>10.588200</xmpG:L>
+                           <xmpG:A>-2</xmpG:A>
+                           <xmpG:B>-9</xmpG:B>
+                        </rdf:li>
+                     </rdf:Seq>
+                  </xmpG:Colorants>
+               </rdf:li>
+            </rdf:Seq>
+         </xmpTPg:SwatchGroups>
+         <dc:format>image/svg+xml</dc:format>
+      </rdf:Description>
+   </rdf:RDF>
+</x:xmpmeta>
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                           
+<?xpacket end="w"?>
+  </metadata>
+</svg>
