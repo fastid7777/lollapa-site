@@ -306,6 +306,34 @@ p{ margin:0; }
   display:block; margin-top:5px; color:var(--muted); font-size:14px; line-height:1.6;
 }
 
+/* ------------------------------------------------- P6 media wall showcase */
+.p6-showcase{ position:relative; overflow:hidden; }
+.p6-showcase::before{
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:radial-gradient(ellipse 70% 60% at 50% 0%, rgba(56,225,255,.16), transparent 70%);
+}
+.p6-showcase .shell{ position:relative; }
+.p6-showcase .section-head{ max-width:46em; margin-left:auto; margin-right:auto; text-align:center; }
+.p6-showcase__figure{ margin:40px auto 0; max-width:1060px; }
+.p6-showcase__player{
+  display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover;
+  border-radius:var(--radius); background:#000;
+  border:1px solid rgba(255,255,255,.14);
+  box-shadow:0 34px 70px -34px rgba(0,0,0,.85), 0 0 0 1px rgba(56,225,255,.06);
+}
+.p6-showcase figcaption{
+  margin-top:16px; text-align:center; color:rgba(255,255,255,.62);
+  font-size:13px; line-height:1.6;
+}
+.p6-showcase figcaption::before{
+  content:""; display:inline-block; width:18px; height:2px; margin-right:10px;
+  vertical-align:middle; background:var(--accent);
+}
+@media (max-width:760px){
+  .p6-showcase__figure{ margin-top:26px; }
+  .p6-showcase figcaption{ font-size:12px; }
+}
+
 /* ------------------------------------------------------------------ cards */
 .grid{ display:grid; gap:24px; }
 .grid--3{ grid-template-columns:repeat(3,1fr); }
