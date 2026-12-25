@@ -1087,3 +1087,30 @@ html[lang="ja"] h1,
 html[lang="ja"] h2,
 html[lang="ja"] h3,
 html[lang="ja"] h4{ letter-spacing:-0.01em; line-height:1.42; }
+
+/* --------------------------------------------------- FAQ (접합유리 LED §) */
+.faq-list{ display:grid; gap:12px; max-width:62em; }
+.faq-item{
+  background:var(--white); border:1px solid var(--line); border-radius:var(--radius-sm);
+  padding:0 22px;
+}
+.faq-item summary{
+  position:relative; cursor:pointer; list-style:none;
+  padding:20px 40px 20px 0; font-weight:700; font-size:16.5px; letter-spacing:-0.02em;
+  color:var(--ink); line-height:1.5;
+}
+.faq-item summary::-webkit-details-marker{ display:none; }
+.faq-item summary::after{
+  content:""; position:absolute; right:4px; top:50%; width:9px; height:9px;
+  border-right:2px solid var(--accent-dim); border-bottom:2px solid var(--accent-dim);
+  transform:translateY(-70%) rotate(45deg); transition:transform .2s var(--ease);
+}
+.faq-item[open] summary::after{ transform:translateY(-30%) rotate(-135deg); }
+.faq-item p{
+  margin:0; padding:18px 0 22px; border-top:1px solid var(--line);
+  color:var(--muted); font-size:15px; line-height:1.85;
+}
+@media (max-width:600px){
+  .faq-item{ padding:0 16px; }
+  .faq-item summary{ font-size:15.5px; }
+}
