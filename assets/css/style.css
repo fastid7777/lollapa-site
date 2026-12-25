@@ -1114,3 +1114,23 @@ html[lang="ja"] h4{ letter-spacing:-0.01em; line-height:1.42; }
   .faq-item{ padding:0 16px; }
   .faq-item summary{ font-size:15.5px; }
 }
+
+/* ---------------------------------------------- LED chip (v5) */
+.chip-strip{ margin-top:48px; padding-top:34px; border-top:1px solid var(--line); }
+.chip-strip__inner{ display:grid; grid-template-columns:190px 1fr; gap:clamp(24px,4vw,48px); align-items:center; }
+.chip-strip__media{ margin:0; border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; background:var(--white); }
+.chip-strip__media img{ width:100%; height:auto; display:block; }
+.chip-strip__body h2,
+.chip-strip__body h3{ font-size:18px; letter-spacing:-0.02em; }
+.chip-strip__line{ margin-top:10px; color:var(--muted); font-size:15px; line-height:1.7; }
+.chip-strip__line strong{ color:var(--ink); font-weight:650; }
+.chip-strip__logos{ display:flex; flex-wrap:wrap; align-items:center; gap:16px 34px; margin-top:22px; }
+.chip-strip__logos img{ height:28px; width:auto; max-width:none; display:block; }
+.chip-strip__logos img.logo--gt{ height:42px; }
+@media (max-width:760px){
+  .chip-strip__inner{ grid-template-columns:1fr; gap:20px; }
+  .chip-strip__media{ max-width:220px; }
+  .chip-strip__logos{ gap:12px 22px; margin-top:16px; }
+  .chip-strip__logos img{ height:22px; }
+  .chip-strip__logos img.logo--gt{ height:32px; }
+}
