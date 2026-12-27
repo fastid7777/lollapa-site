@@ -41,10 +41,10 @@
         fastid1004@naver.com
       </a>
       <div class="lang-switch" role="group" aria-label="言語選択">
-        <a href="../index.html" hreflang="ko" lang="ko">KR</a>
-        <a href="../en/index.html" hreflang="en" lang="en">EN</a>
-        <a href="../zh/index.html" hreflang="zh-Hans" lang="zh-CN">中文</a>
-        <a href="index.html" hreflang="ja" lang="ja" aria-current="true">日本語</a>
+        <a href="../cases.html" hreflang="ko" lang="ko">KR</a>
+        <a href="../en/cases.html" hreflang="en" lang="en">EN</a>
+        <a href="../zh/cases.html" hreflang="zh-Hans" lang="zh-CN">中文</a>
+        <a href="cases.html" hreflang="ja" lang="ja" aria-current="true">日本語</a>
       </div>
     </nav>
   </div>
@@ -97,7 +97,7 @@
 
       <div class="grid grid--3" data-case-list>
 
-        <article class="card case-card case-item reveal" data-cat="mediawall">
+        <article class="card case-card case-item reveal" id="case-cinema" data-cat="mediawall">
           <div class="card__media">
             <span class="card__tag">透明LEDメディアウォール</span>
             <img src="../assets/img/case-cinema-cube-night.jpg" alt="夜間に映像を表示する釜山映画の殿堂メディアキューブ" loading="lazy">
@@ -109,7 +109,7 @@
           </div>
         </article>
 
-        <article class="card case-card case-item reveal" data-cat="mediawall">
+        <article class="card case-card case-item reveal" id="case-mokpo" data-cat="mediawall">
           <div class="card__media">
             <span class="card__tag">メディアボックス</span>
             <img src="../assets/img/case-mokpo-media-box-night.jpg" alt="夜間に上下のガラス面へ映像を表示する木浦総合競技場入口のメディアボックス" loading="lazy">
@@ -121,19 +121,19 @@
           </div>
         </article>
 
-        <article class="card case-card case-item reveal" data-cat="mediawall">
+        <article class="card case-card case-item reveal" id="case-maeheon" data-cat="mediawall">
           <div class="card__media">
             <span class="card__tag">メディアウォール</span>
             <img src="../assets/img/case-yangjae-bridge-day.jpg" alt="昼間に見た良才川メホン橋の透明ガラス メディアウォール" loading="lazy">
           </div>
           <div class="card__body">
             <h3>良才川 メホン橋 透明ガラス メディアウォール</h3>
-            <div class="case-card__meta"><span>ソウル</span><span>P30</span><span>稼働4年</span></div>
+            <div class="case-card__meta"><span>ソウル</span><span>P30</span><span>2019年設置</span></div>
             <p>橋の全長にわたる透明ガラス メディアウォール。消灯していても木と空が見え、点灯すれば遊歩道沿いの夜の見どころになります。</p>
           </div>
         </article>
 
-        <article class="card case-card case-item reveal" data-cat="facade">
+        <article class="card case-card case-item reveal" id="case-buam" data-cat="facade">
           <div class="card__media">
             <span class="card__tag">メディアファサード</span>
             <img src="../assets/img/case-buam-glass-facade-2.jpg" alt="釜岩複合メルチセンターの外壁ガラス面に映像が表示される様子" loading="lazy">
@@ -145,7 +145,7 @@
           </div>
         </article>
 
-        <article class="card case-card case-item reveal" data-cat="mediawall">
+        <article class="card case-card case-item reveal" id="case-yongin" data-cat="mediawall">
           <div class="card__media">
             <span class="card__tag">メディア手すり</span>
             <img src="../assets/img/case-yongin-handrail-night.jpg" alt="夜間に色のついた映像が流れる金良橋のメディア手すり" loading="lazy">
@@ -157,7 +157,7 @@
           </div>
         </article>
 
-        <article class="card case-card case-item reveal" data-cat="facade">
+        <article class="card case-card case-item reveal" id="case-yangju" data-cat="facade">
           <div class="card__media">
             <span class="card__tag">メディアファサード</span>
             <img src="../assets/img/case-yangju-soc-dusk.jpg" alt="夕暮れの楊州 京畿クムトゥルSOCファサード メディアウォール" loading="lazy">
@@ -169,7 +169,7 @@
           </div>
         </article>
 
-        <article class="card case-card case-item reveal" data-cat="facade">
+        <article class="card case-card case-item reveal" id="case-sian" data-cat="facade">
           <div class="card__media">
             <span class="card__tag">メディアファサード</span>
             <img src="../assets/img/case-sian-joycity-night.jpg" alt="夜間に非整形のガラスファサード全体が画面になる西安ジョイシティ" loading="lazy">
@@ -181,7 +181,7 @@
           </div>
         </article>
 
-        <article class="card case-card case-item reveal" data-cat="mediawall">
+        <article class="card case-card case-item reveal" id="case-dalian" data-cat="mediawall">
           <div class="card__media">
             <span class="card__tag">メディアボックス</span>
             <img src="../assets/img/case-dalian-media-box.jpg" alt="夕暮れの大連ヨットマリーナにある可搬型合わせガラスLEDメディアボックス" loading="lazy">
@@ -193,7 +193,7 @@
           </div>
         </article>
 
-        <article class="card case-card case-item reveal" data-cat="mediawall">
+        <article class="card case-card case-item reveal" id="case-indoor-p6" data-cat="mediawall">
           <div class="card__media">
             <span class="card__tag">屋内メディアウォール</span>
             <img src="../assets/img/content-transparent-display-room.jpg" alt="屋内ロビーに設置された透明合わせガラスLEDメディアウォール" loading="lazy">
@@ -205,7 +205,7 @@
           </div>
         </article>
 
-        <article class="card case-card case-item reveal" data-cat="mediawall">
+        <article class="card case-card case-item reveal" id="case-gwangju-opo" data-cat="mediawall">
           <div class="card__media card__media--blank">
             <div><b>歩道橋メディア手すり</b><small>現場映像で記録</small></div>
           </div>
@@ -216,7 +216,7 @@
           </div>
         </article>
 
-        <article class="card case-card case-item reveal" data-cat="mediawall">
+        <article class="card case-card case-item reveal" id="case-danyang" data-cat="mediawall">
           <div class="card__media card__media--blank">
             <div><b>遊歩道メディアウォール</b><small>現場映像で記録</small></div>
           </div>
@@ -227,7 +227,7 @@
           </div>
         </article>
 
-        <article class="card case-card case-item reveal" data-cat="facade">
+        <article class="card case-card case-item reveal" id="case-shanghai" data-cat="facade">
           <div class="card__media card__media--blank">
             <div><b>展望エレベーター メディアガラス</b><small>現場映像で記録</small></div>
           </div>
@@ -238,7 +238,7 @@
           </div>
         </article>
 
-        <article class="card case-card case-item reveal" data-cat="mediawall">
+        <article class="card case-card case-item reveal" id="case-gimpo" data-cat="mediawall">
           <div class="card__media card__media--blank">
             <div><b>水辺メディア景観</b><small>現場映像で記録</small></div>
           </div>
@@ -249,7 +249,7 @@
           </div>
         </article>
 
-        <article class="card case-card case-item reveal" data-cat="facade">
+        <article class="card case-card case-item reveal" id="case-hanwha" data-cat="facade">
           <div class="card__media card__media--blank">
             <div><b>スタジアム メディアウォール</b><small>点検記録</small></div>
           </div>

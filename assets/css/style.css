@@ -338,6 +338,10 @@ p{ margin:0; }
 
 /* ------------------------------------------------------------------ cards */
 .grid{ display:grid; gap:24px; }
+/* display:grid 자식의 기본 min-width:auto 는 안쪽 표(min-width)만큼 칸을 늘려
+   좁은 화면에서 페이지 전체 가로 스크롤을 만든다. 0으로 막고 표는 .table-wrap 안에서 민다. */
+.grid > .reveal,
+.split > .reveal{ min-width:0; }
 .grid--3{ grid-template-columns:repeat(3,1fr); }
 .grid--2{ grid-template-columns:repeat(2,1fr); }
 .grid--4{ grid-template-columns:repeat(4,1fr); }
@@ -555,10 +559,11 @@ p{ margin:0; }
 .cases-empty{
   padding:60px 0; text-align:center; color:var(--muted); font-size:15px;
 }
+.case-item{ scroll-margin-top:calc(var(--header-h) + 24px); }
 
 /* ------------------------------------------------------------------ tables */
 .table-wrap{
-  overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius);
+  overflow-x:auto; max-width:100%; border:1px solid var(--line); border-radius:var(--radius);
   background:var(--white);
   -webkit-overflow-scrolling:touch;
 }
