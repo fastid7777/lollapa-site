@@ -1295,6 +1295,7 @@ html[lang="ja"] h4{ letter-spacing:-0.01em; line-height:1.42; }
 /* ---------------------------------------------- 단열 복층유리(IGU) P30 시연 갤러리 (2026-12-28) */
 .igu-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:22px; margin-top:44px; }
 .igu-grid .irregular-card__media{ aspect-ratio:16/9; }
+.igu-grid .irregular-card__step{ top:auto; bottom:14px; }
 @media (max-width:760px){
   .igu-grid{ gap:16px; margin-top:30px; }
 }
