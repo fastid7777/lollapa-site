@@ -200,10 +200,9 @@ p{ margin:0; }
   margin-top:24px; max-width:41em;
   color:rgba(255,255,255,.74); font-size:clamp(15px,1.5vw,18px); line-height:1.75;
 }
-.hero__actions{ margin-top:38px; display:flex; flex-wrap:wrap; gap:12px; }
-/* 한국어 메인 히어로는 5개 CTA — 데스크톱에서 한 줄에 2~3개씩 자연스럽게 줄바꿈되도록 조정 */
-html[lang="ko"] .hero__actions{ margin-top:34px; gap:10px; }
-html[lang="ko"] .hero__actions .btn{ padding:13px 22px; font-size:14.5px; }
+.hero__actions{ margin-top:34px; display:flex; flex-wrap:wrap; gap:10px; }
+/* 메인 히어로는 한국어·영어·중국어·일본어 모두 5개 CTA — 한 줄에 2~3개씩 자연스럽게 줄바꿈되도록 조정 */
+.hero__actions .btn{ padding:13px 22px; font-size:14.5px; }
 
 .hero__meta{
   position:absolute; right:24px; bottom:clamp(56px,8vh,110px);
@@ -791,9 +790,8 @@ td .sub{ display:block; color:var(--muted); font-size:12.5px; margin-top:3px; }
     background:
       linear-gradient(0deg, rgba(8,11,15,.96) 6%, rgba(8,11,15,.72) 46%, rgba(8,11,15,.42) 100%);
   }
-  .hero__actions .btn{ flex:1 1 100%; }
-  html[lang="ko"] .hero__actions{ margin-top:26px; gap:8px; }
-  html[lang="ko"] .hero__actions .btn{ padding:12px 16px; font-size:14.5px; }
+  .hero__actions{ margin-top:26px; gap:8px; }
+  .hero__actions .btn{ flex:1 1 100%; padding:12px 16px; font-size:14.5px; }
 
   .grid--3,
   .grid--2,
