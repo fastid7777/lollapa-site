@@ -1305,3 +1305,83 @@ html[lang="ja"] h4{ letter-spacing:-0.01em; line-height:1.42; }
 .case-highlight--solo{ grid-template-columns:1fr; }
 .case-highlight--solo .case-highlight__media{ aspect-ratio:16/9; align-self:center; border-radius:var(--radius-sm); overflow:hidden; }
 .case-highlight--solo .case-highlight__media img{ aspect-ratio:auto; }
+
+/* ---------------------------------------------- KTR P6 휘도 시험성적서 (2026-12-28) */
+.ktr{ position:relative; overflow:hidden; }
+.ktr::before{ content:""; position:absolute; inset:0; pointer-events:none;
+  background:radial-gradient(ellipse 70% 60% at 50% 0%, rgba(56,225,255,.16), transparent 72%); }
+.ktr .shell{ position:relative; }
+.ktr-head{ max-width:none; }
+.ktr-head__brand{ display:flex; flex-wrap:wrap; align-items:center; gap:10px 12px; margin-bottom:20px; }
+.ktr-logo{ display:inline-flex; align-items:center; padding:8px 16px; border-radius:10px; background:#fff; line-height:0; }
+.ktr-logo img{ display:block; height:30px; width:auto; max-width:none; }
+.ktr-badge{ display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px;
+  border:1px solid rgba(56,225,255,.38); background:rgba(56,225,255,.10); color:var(--accent);
+  font-size:12.5px; font-weight:700; letter-spacing:.02em; line-height:1.4; white-space:nowrap; }
+.ktr-head h2{ font-size:clamp(28px,4.2vw,48px); letter-spacing:-0.04em; }
+.ktr-sub{ margin-top:12px; color:rgba(255,255,255,.72); font-size:15px; font-weight:600; line-height:1.6; letter-spacing:0; }
+.ktr-kpis{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(10px,2vw,22px); margin-top:38px; }
+.ktr-kpi{ display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center;
+  padding:clamp(20px,3vw,34px) 12px clamp(18px,2.6vw,28px);
+  background:linear-gradient(180deg, rgba(255,255,255,.075), rgba(255,255,255,.025));
+  border:1px solid rgba(255,255,255,.14); border-radius:var(--radius);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.09); }
+.ktr-kpi__pos{ display:inline-flex; align-items:center; gap:7px; padding:4px 12px; border-radius:999px;
+  background:rgba(56,225,255,.12); color:var(--accent); font-size:13px; font-weight:700; letter-spacing:.02em; line-height:1.4; }
+.ktr-kpi__pos::before{ content:""; width:6px; height:6px; border-radius:50%; background:var(--accent); }
+.ktr-kpi__num{ margin-top:14px; font-size:clamp(30px,7.6vw,84px); font-weight:800; line-height:1;
+  letter-spacing:-0.045em; color:#fff; font-variant-numeric:tabular-nums; text-shadow:0 0 36px rgba(56,225,255,.40); }
+.ktr-kpi__unit{ margin-top:8px; font-size:clamp(13px,1.35vw,18px); font-weight:700; color:rgba(255,255,255,.72); letter-spacing:.01em; }
+.ktr-note{ margin-top:18px; color:rgba(255,255,255,.60); font-size:13.5px; line-height:1.75; text-align:center; }
+.ktr-docs{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; margin-top:36px; align-items:start; }
+.ktr-doc{ margin:0; overflow:hidden; border:1px solid rgba(255,255,255,.16); border-radius:var(--radius);
+  background:rgba(255,255,255,.05); box-shadow:0 34px 64px -42px rgba(0,0,0,.85); }
+.ktr-doc img{ width:100%; height:auto; display:block; background:#fff; }
+.ktr-doc figcaption{ padding:12px 16px 13px; color:rgba(255,255,255,.78); font-size:13px; line-height:1.55; text-align:center; }
+.ktr-fine{ margin-top:22px; color:rgba(255,255,255,.46); font-size:12.5px; line-height:1.72; }
+@media (max-width:760px){
+  .ktr-kpis{ gap:8px; margin-top:26px; }
+  .ktr-kpi{ padding:16px 4px 14px; border-radius:12px; }
+  .ktr-kpi__pos{ font-size:11px; padding:3px 7px; gap:5px; }
+  .ktr-kpi__num{ margin-top:10px; font-size:clamp(24px,7.8vw,40px); }
+  .ktr-kpi__unit{ font-size:12px; }
+  .ktr-note{ text-align:left; font-size:12.5px; }
+  .ktr-docs{ grid-template-columns:1fr; gap:18px; margin-top:26px; }
+  .ktr-logo{ padding:6px 12px; }
+  .ktr-logo img{ height:22px; }
+  .ktr-badge{ font-size:11.5px; }
+}
+
+/* P6 쇼케이스 — KTR 휘도 시험결과 한 줄 배지 (index) */
+.p6-showcase__proof{ margin:22px auto 0; max-width:48em; text-align:center; color:rgba(255,255,255,.64); font-size:14px; line-height:1.75; }
+.p6-showcase__proof strong{ color:#fff; font-weight:700; }
+.p6-showcase__proof .link-arrow{ margin-left:8px; color:var(--accent); border-bottom-color:rgba(56,225,255,.35); }
+.p6-showcase__proof .link-arrow:hover{ border-bottom-color:var(--accent); }
+
+/* 접합유리 LED 가이드 — KTR 휘도 하이라이트 배너 */
+.ktr-banner{ display:grid; grid-template-columns:auto minmax(0,1fr) auto auto; align-items:center; gap:18px 24px;
+  margin-top:30px; padding:20px 24px; background:var(--white); border:1px solid var(--line);
+  border-left:3px solid #0E7A93; border-radius:var(--radius);
+  transition:transform .35s var(--ease), box-shadow .35s var(--ease); }
+.ktr-banner:hover{ transform:translateY(-3px); box-shadow:0 26px 48px -30px rgba(11,15,20,.28); }
+.ktr-banner__brand{ display:flex; align-items:center; justify-content:center; padding:8px 14px; border:1px solid var(--line); border-radius:10px; background:#fff; line-height:0; }
+.ktr-banner__brand img{ display:block; height:26px; width:auto; max-width:none; }
+.ktr-banner__body{ display:flex; flex-direction:column; gap:3px; min-width:0; }
+.ktr-banner__eyebrow{ color:#0E7A93; font-size:12px; font-weight:700; letter-spacing:.02em; }
+.ktr-banner__title{ font-size:clamp(17px,1.8vw,20px); font-weight:700; letter-spacing:-0.02em; color:var(--ink); }
+.ktr-banner__kpis{ display:flex; align-items:baseline; flex-wrap:wrap; gap:4px 16px; }
+.ktr-banner__kpis span{ color:var(--muted); font-size:12.5px; font-weight:600; white-space:nowrap; }
+.ktr-banner__kpis b{ margin-right:4px; font-size:clamp(22px,2.4vw,30px); font-weight:800; letter-spacing:-0.035em; color:var(--ink); font-variant-numeric:tabular-nums; }
+.ktr-banner__kpis em{ font-style:normal; color:var(--muted); font-size:13px; font-weight:700; }
+.ktr-banner__link{ color:#0E7A93; font-size:14px; font-weight:700; white-space:nowrap; }
+.ktr-banner__link::after{ content:" →"; }
+@media (max-width:900px){
+  .ktr-banner{ grid-template-columns:auto minmax(0,1fr); }
+  .ktr-banner__kpis{ grid-column:1 / -1; }
+  .ktr-banner__link{ grid-column:1 / -1; }
+}
+@media (max-width:560px){
+  .ktr-banner{ padding:18px 18px; gap:14px; }
+  .ktr-banner__brand img{ height:22px; }
+  .ktr-banner__kpis{ gap:2px 12px; }
+}
