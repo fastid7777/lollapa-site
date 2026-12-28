@@ -1403,5 +1403,6 @@ html[lang="ja"] h4{ letter-spacing:-0.01em; line-height:1.42; }
 /* ---------------------------------------------- 컨테이너형 투명LED 전 과정 갤러리 (2026-12-28) */
 .container-grid .irregular-card__step{ top:auto; bottom:14px; }
 .container-grid .irregular-card__body{ flex:1; }
+.mobile-showcase .container-grid .irregular-card__body h3{ color:var(--ink); }
 .mobile-showcase .irregular-video{ background:#080B10; border:1px solid rgba(255,255,255,.08); box-shadow:none; }
 .mobile-showcase .irregular-video--second{ margin-top:14px; }
