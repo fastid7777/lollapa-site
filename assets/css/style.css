@@ -1332,13 +1332,13 @@ html[lang="ja"] h4{ letter-spacing:-0.01em; line-height:1.42; }
 .ktr-kpi__num{ margin-top:14px; font-size:clamp(30px,7.6vw,84px); font-weight:800; line-height:1;
   letter-spacing:-0.045em; color:#fff; font-variant-numeric:tabular-nums; text-shadow:0 0 36px rgba(56,225,255,.40); }
 .ktr-kpi__unit{ margin-top:8px; font-size:clamp(13px,1.35vw,18px); font-weight:700; color:rgba(255,255,255,.72); letter-spacing:.01em; }
-.ktr-note{ margin-top:18px; color:rgba(255,255,255,.60); font-size:13.5px; line-height:1.75; text-align:center; }
+.ktr-note{ margin-top:18px; color:rgba(255,255,255,.60); font-size:13.5px; line-height:1.75; text-align:center; text-wrap:balance; }
 .ktr-docs{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; margin-top:36px; align-items:start; }
 .ktr-doc{ margin:0; overflow:hidden; border:1px solid rgba(255,255,255,.16); border-radius:var(--radius);
   background:rgba(255,255,255,.05); box-shadow:0 34px 64px -42px rgba(0,0,0,.85); }
 .ktr-doc img{ width:100%; height:auto; display:block; background:#fff; }
 .ktr-doc figcaption{ padding:12px 16px 13px; color:rgba(255,255,255,.78); font-size:13px; line-height:1.55; text-align:center; }
-.ktr-fine{ margin-top:22px; color:rgba(255,255,255,.46); font-size:12.5px; line-height:1.72; }
+.ktr-fine{ margin-top:22px; color:rgba(255,255,255,.46); font-size:12.5px; line-height:1.72; text-wrap:balance; }
 @media (max-width:760px){
   .ktr-kpis{ gap:8px; margin-top:26px; }
   .ktr-kpi{ padding:16px 4px 14px; border-radius:12px; }
@@ -1359,19 +1359,19 @@ html[lang="ja"] h4{ letter-spacing:-0.01em; line-height:1.42; }
 .p6-showcase__proof .link-arrow:hover{ border-bottom-color:var(--accent); }
 
 /* 접합유리 LED 가이드 — KTR 휘도 하이라이트 배너 */
-.ktr-banner{ display:grid; grid-template-columns:auto minmax(0,1fr) auto auto; align-items:center; gap:18px 24px;
-  margin-top:30px; padding:20px 24px; background:var(--white); border:1px solid var(--line);
+.ktr-banner{ display:grid; grid-template-columns:auto minmax(0,1fr) auto auto; align-items:center; gap:18px 20px;
+  margin-top:30px; padding:20px 22px; background:var(--white); border:1px solid var(--line);
   border-left:3px solid #0E7A93; border-radius:var(--radius);
   transition:transform .35s var(--ease), box-shadow .35s var(--ease); }
 .ktr-banner:hover{ transform:translateY(-3px); box-shadow:0 26px 48px -30px rgba(11,15,20,.28); }
-.ktr-banner__brand{ display:flex; align-items:center; justify-content:center; padding:8px 14px; border:1px solid var(--line); border-radius:10px; background:#fff; line-height:0; }
-.ktr-banner__brand img{ display:block; height:26px; width:auto; max-width:none; }
+.ktr-banner__brand{ display:flex; align-items:center; justify-content:center; padding:8px 12px; border:1px solid var(--line); border-radius:10px; background:#fff; line-height:0; }
+.ktr-banner__brand img{ display:block; height:24px; width:auto; max-width:none; }
 .ktr-banner__body{ display:flex; flex-direction:column; gap:3px; min-width:0; }
 .ktr-banner__eyebrow{ color:#0E7A93; font-size:12px; font-weight:700; letter-spacing:.02em; }
 .ktr-banner__title{ font-size:clamp(17px,1.8vw,20px); font-weight:700; letter-spacing:-0.02em; color:var(--ink); }
-.ktr-banner__kpis{ display:flex; align-items:baseline; flex-wrap:wrap; gap:4px 16px; }
+.ktr-banner__kpis{ display:flex; align-items:baseline; flex-wrap:wrap; gap:4px 12px; }
 .ktr-banner__kpis span{ color:var(--muted); font-size:12.5px; font-weight:600; white-space:nowrap; }
-.ktr-banner__kpis b{ margin-right:4px; font-size:clamp(22px,2.4vw,30px); font-weight:800; letter-spacing:-0.035em; color:var(--ink); font-variant-numeric:tabular-nums; }
+.ktr-banner__kpis b{ margin-right:4px; font-size:clamp(20px,2vw,26px); font-weight:800; letter-spacing:-0.035em; color:var(--ink); font-variant-numeric:tabular-nums; }
 .ktr-banner__kpis em{ font-style:normal; color:var(--muted); font-size:13px; font-weight:700; }
 .ktr-banner__link{ color:#0E7A93; font-size:14px; font-weight:700; white-space:nowrap; }
 .ktr-banner__link::after{ content:" →"; }
