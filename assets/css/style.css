@@ -1393,3 +1393,9 @@ html[lang="ja"] h4{ letter-spacing:-0.01em; line-height:1.42; }
 @media (max-width:760px){
   .cert-grid--kc{ grid-template-columns:repeat(2,1fr); }
 }
+
+/* ---------------------------------------------- 한화이글스 몬스터미디어월 전 과정 갤러리 (2026-12-28) */
+.hanwha-grid .irregular-card__media{ aspect-ratio:16/9; }
+.hanwha-grid .irregular-card__step{ top:auto; bottom:14px; }
+.hanwha-grid .irregular-card__body{ flex:1; }
+.irregular-card__credit{ display:block; margin-top:auto; padding-top:4px; color:var(--muted); font-size:11.5px; line-height:1.5; letter-spacing:.01em; opacity:.9; }
