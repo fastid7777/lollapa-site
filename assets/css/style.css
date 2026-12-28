@@ -1038,7 +1038,7 @@ a.partner:hover{
 .cert-strip__head{ display:flex; flex-wrap:wrap; align-items:baseline; gap:8px 20px; }
 .cert-strip__head h3{ font-size:19px; }
 .cert-strip__head p{ flex:1 1 320px; color:var(--muted); font-size:13.5px; line-height:1.7; }
-.cert-strip__grid{ display:grid; grid-template-columns:repeat(8,1fr); gap:12px; margin-top:20px; }
+.cert-strip__grid{ display:grid; grid-template-columns:repeat(7,1fr); gap:12px; margin-top:20px; }
 
 /* --- 사업증빙 목록 --- */
 .cert-docs{
@@ -1385,4 +1385,11 @@ html[lang="ja"] h4{ letter-spacing:-0.01em; line-height:1.42; }
   .ktr-banner{ padding:18px 18px; gap:14px; }
   .ktr-banner__brand img{ height:22px; }
   .ktr-banner__kpis{ gap:2px 12px; }
+}
+
+/* ---------------------------------------------- KC 인증 3종 3열 그리드 · 사례 카드 영상 링크 (2026-12-28) */
+.cert-grid--kc{ grid-template-columns:repeat(3,1fr); max-width:900px; }
+.card__foot .link-arrow{ font-size:14px; }
+@media (max-width:760px){
+  .cert-grid--kc{ grid-template-columns:repeat(2,1fr); }
 }
