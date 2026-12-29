@@ -871,14 +871,15 @@ html[lang="zh-CN"] h4{ letter-spacing:0; }
   .nav .header-phone{ display:none; }
 }
 
-/* LOLLAPA lockup (mark + wordmark svg) — keep the whole logo inside the header
+/* APS LOLLAPA lockup (APS DNL emblem + wordmark svg) — keep the whole logo inside the header
    at every width: fixed height, aspect-ratio keeps width, nothing is cropped. */
 .brand img{
-  height:34px; width:auto; max-width:none; display:block;
-  aspect-ratio:139.57 / 40;
+  height:40px; width:auto; max-width:none; display:block;
+  aspect-ratio:380.7 / 100;
 }
-@media (max-width:760px){ .brand img{height:30px} }
-@media (max-width:420px){ .brand img{height:27px} }
+.footer-brand .brand img{ height:34px; }
+@media (max-width:760px){ .brand img{height:32px} .footer-brand .brand img{height:30px} }
+@media (max-width:420px){ .brand img{height:29px} }
 
 /* --------------------------------------------------- contact priority */
 .footer-col a small{
@@ -971,6 +972,12 @@ a.partner:hover{
 .partner__link{
   margin-top:auto; font-size:13.5px; font-weight:600; color:#0E7A93;
 }
+.partner__ext{
+  display:inline-block; font-size:12px; font-weight:700; color:#0E7A93;
+  transform:translateY(-1px); margin-left:2px;
+}
+a.partner--link:hover .partner__link,
+a.partner--link:hover .partner__ext{ color:#0A5E73; }
 @media (max-width:900px){
   .partner-grid{ grid-template-columns:1fr; }
 }
